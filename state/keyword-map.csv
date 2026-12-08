@@ -408,71 +408,71 @@ keyword,volume,kd,cpc,source,intent,scope,cluster_id,role,decision,target_url,re
 صيانة مكيفات شباك,10-100,,,keyword-planner,transactional,in-scope,window-repair,secondary,included,/services/window-ac-repair/,
 فني تكييف شباك,10-100,,,keyword-planner,transactional,in-scope,window-repair,secondary,included,/services/window-ac-repair/,
 الشروط والأحكام,,,,claude-research,navigational,in-scope,terms,primary,included,/terms/,
-تصليح غسالات,5400,36,,semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
+تصليح غسالات,5400,36,,semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,washing,primary,included,/services/washing-machine-repair/,owner 2026-12-08: service / nationality pages confirmed
 صناعيه الجهراء,5400,27,,semrush:kuwaitrepair.com,,junk,,none,excluded,,"ambiguous / navigational (place, telephone exchange or one generic word)"
 سنترال الجهراء,2900,31,,semrush:www.syanatakeef.com ; semrush:فني-تكييف-الكويت.com,,junk,,none,excluded,,"ambiguous / navigational (place, telephone exchange or one generic word)"
-تصليح غسالات اتوماتيك,1300,13,,semrush:kuwaitrepair.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
-فني غسالات,1000,28,,semrush:kuwaitrepair.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
-كولكس,1000,26,,semrush:www.syanatakeef.com,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-coolex kuwait,880,21,,semrush:www.syanatakeef.com,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
+تصليح غسالات اتوماتيك,1300,13,,semrush:kuwaitrepair.com,,not-offered,washing,secondary,included,/services/washing-machine-repair/,owner 2026-12-08: service / nationality pages confirmed
+فني غسالات,1000,28,,semrush:kuwaitrepair.com,,not-offered,washing,secondary,included,/services/washing-machine-repair/,owner 2026-12-08: service / nationality pages confirmed
+كولكس,1000,26,,semrush:www.syanatakeef.com,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+coolex kuwait,880,21,,semrush:www.syanatakeef.com,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
 تكييف,880,20,,semrush:kuwaitrepair.com,,junk,,none,excluded,,"ambiguous / navigational (place, telephone exchange or one generic word)"
 غسالة اتوماتيك,880,13,,semrush:kuwaitrepair.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
 ac maintenance,720,9,,semrush:airconditioner-technician.com ; semrush:rabwaglobalac.com ; semrush:www.syanatakeef.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
 ac repair,720,9,,semrush:acfix-kw.com ; semrush:homeappliancerepairkuwait.com ; semrush:rabwaglobalac.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
-فني تكييف باكستاني,720,9,,keyword-planner ; semrush:airconditioner-technician.com ; semrush:fixackuwait.com ; semrush:kuwaitrepair.com ; semrush:www.syanatakeef.com ; semrush:فني-تكييف-الكويت.com,,deferred,,none,deferred,,technician nationality — waiting for owner answer (asked 2026-12-08)
+فني تكييف باكستاني,720,9,,keyword-planner ; semrush:airconditioner-technician.com ; semrush:fixackuwait.com ; semrush:kuwaitrepair.com ; semrush:www.syanatakeef.com ; semrush:فني-تكييف-الكويت.com,,deferred,pak,primary,included,/services/pakistani-ac-technician/,owner 2026-12-08: service / nationality pages confirmed
 ac repair kuwait,590,18,,semrush:airconditioner-technician.com ; semrush:homeappliancerepairkuwait.com ; semrush:rabwaglobalac.com ; semrush:www.syanatakeef.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
 كهربائي منازل سلوى,590,5,,semrush:acfix-kw.com,,not-offered,,none,excluded,,service not offered: home electrician
-تصليح غسالات هندي,480,34,,semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
-شركة كولكس,480,27,,semrush:www.syanatakeef.com,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-صيانة غسالات,480,29,,semrush:kuwaitrepair.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
+تصليح غسالات هندي,480,34,,semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,washing,secondary,included,/services/washing-machine-repair/,owner 2026-12-08: service / nationality pages confirmed
+شركة كولكس,480,27,,semrush:www.syanatakeef.com,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+صيانة غسالات,480,29,,semrush:kuwaitrepair.com,,not-offered,washing,secondary,included,/services/washing-machine-repair/,owner 2026-12-08: service / nationality pages confirmed
 washing machine repair,390,8,,semrush:homeappliancerepairkuwait.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
 تصليح,390,15,,semrush:kuwaitrepair.com,,junk,,none,excluded,,"ambiguous / navigational (place, telephone exchange or one generic word)"
 ac repair near me,320,13,,semrush:rabwaglobalac.com ; semrush:www.syanatakeef.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
 air conditioning repair near me,320,8,,semrush:airconditioner-technician.com ; semrush:fixackuwait.com ; semrush:homeappliancerepairkuwait.com ; semrush:kuwaitrepair.com ; semrush:rabwaglobalac.com ; semrush:www.syanatakeef.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
-فني تكييف هندي الجهراء,320,9,,semrush:www.acrepairkuwait.com ; semrush:zat-fix.com,,deferred,,none,deferred,,technician nationality — waiting for owner answer (asked 2026-12-08)
+فني تكييف هندي الجهراء,320,9,,semrush:www.acrepairkuwait.com ; semrush:zat-fix.com,,deferred,ind,secondary,included,/services/indian-ac-technician/,owner 2026-12-08: service / nationality pages confirmed
 كهربائي مبارك الكبير,320,11,,semrush:acfix-kw.com,,not-offered,,none,excluded,,service not offered: home electrician
-تصليح ثلاجات الكويت,260,12,,semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
-تصليح ثلاجات هندي,260,14,,semrush:kuwaitrepair.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
-تصليح فريزرات,260,12,,semrush:kuwaitrepair.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
+تصليح ثلاجات الكويت,260,12,,semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,fridge,primary,included,/services/fridge-repair/,owner 2026-12-08: service / nationality pages confirmed
+تصليح ثلاجات هندي,260,14,,semrush:kuwaitrepair.com,,not-offered,fridge,secondary,included,/services/fridge-repair/,owner 2026-12-08: service / nationality pages confirmed
+تصليح فريزرات,260,12,,semrush:kuwaitrepair.com,,not-offered,fridge,secondary,included,/services/fridge-repair/,owner 2026-12-08: service / nationality pages confirmed
 صيانة,260,15,,semrush:kuwaitrepair.com,,junk,,none,excluded,,"ambiguous / navigational (place, telephone exchange or one generic word)"
-فني غسالات اتوماتيك,260,41,,semrush:kuwaitrepair.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
-مصلح ثلاجات,260,9,,semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
-مصلح غسالات,260,5,,semrush:kuwaitrepair.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
+فني غسالات اتوماتيك,260,41,,semrush:kuwaitrepair.com,,not-offered,washing,secondary,included,/services/washing-machine-repair/,owner 2026-12-08: service / nationality pages confirmed
+مصلح ثلاجات,260,9,,semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,fridge,secondary,included,/services/fridge-repair/,owner 2026-12-08: service / nationality pages confirmed
+مصلح غسالات,260,5,,semrush:kuwaitrepair.com,,not-offered,washing,secondary,included,/services/washing-machine-repair/,owner 2026-12-08: service / nationality pages confirmed
 refrigerator repair near me,210,25,,semrush:homeappliancerepairkuwait.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
 sc2000n ba7826,210,9,,semrush:www.syanatakeef.com,,competitor-brand,,none,excluded,,competitor-brand / brand agent (navigational; we are not an agent)
-تصليح ثلاجات الجهراء,210,9,,semrush:kuwaitrepair.com ; semrush:www.acrepairkuwait.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
-تصليح غسالات الجهراء,210,5,,semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
-تكييف كولكس,210,26,,semrush:www.syanatakeef.com,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
+تصليح ثلاجات الجهراء,210,9,,semrush:kuwaitrepair.com ; semrush:www.acrepairkuwait.com,,not-offered,fridge,secondary,included,/services/fridge-repair/,owner 2026-12-08: service / nationality pages confirmed
+تصليح غسالات الجهراء,210,5,,semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,washing,secondary,included,/services/washing-machine-repair/,owner 2026-12-08: service / nationality pages confirmed
+تكييف كولكس,210,26,,semrush:www.syanatakeef.com,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
 شركة الاتحاد التجارية الصيانة,210,10,,semrush:kuwaitrepair.com ; semrush:zat-fix.com,,competitor-brand,,none,excluded,,competitor-brand / brand agent (navigational; we are not an agent)
-فني ثلاجات الكويت,210,10,,semrush:kuwaitrepair.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
+فني ثلاجات الكويت,210,10,,semrush:kuwaitrepair.com,,not-offered,fridge,secondary,included,/services/fridge-repair/,owner 2026-12-08: service / nationality pages confirmed
 ac technician,170,16,,semrush:rabwaglobalac.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
 hvac repair,170,16,,semrush:acfix-kw.com ; semrush:airconditioner-technician.com ; semrush:fixackuwait.com ; semrush:homeappliancerepairkuwait.com ; semrush:kuwaitrepair.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
 hvac technician,170,20,,semrush:airconditioner-technician.com ; semrush:فني-مكيفات-الكويت.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
-تصليح ثلاجات باكستاني,170,7,,semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
-تصليح غسالات حولي,170,16,,semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
-صيانة الغانم للتكييف,170,28,,semrush:www.acrepairkuwait.com,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-صيانة تكييف مركزي ٢٤ ساعة الغانم,170,11,,semrush:airconditioner-technician.com ; semrush:kuwaitrepair.com ; semrush:rabwaglobalac.com ; semrush:www.acrepairkuwait.com ; semrush:www.syanatakeef.com ; semrush:zat-fix.com ; semrush:فني-تكييف-الكويت.com,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
+تصليح ثلاجات باكستاني,170,7,,semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,fridge,secondary,included,/services/fridge-repair/,owner 2026-12-08: service / nationality pages confirmed
+تصليح غسالات حولي,170,16,,semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,washing,secondary,included,/services/washing-machine-repair/,owner 2026-12-08: service / nationality pages confirmed
+صيانة الغانم للتكييف,170,28,,semrush:www.acrepairkuwait.com,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+صيانة تكييف مركزي ٢٤ ساعة الغانم,170,11,,semrush:airconditioner-technician.com ; semrush:kuwaitrepair.com ; semrush:rabwaglobalac.com ; semrush:www.acrepairkuwait.com ; semrush:www.syanatakeef.com ; semrush:zat-fix.com ; semrush:فني-تكييف-الكويت.com,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
 قطع غيار تكييف,170,8,,semrush:www.syanatakeef.com,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
 كهربائي سلوى,170,9,,semrush:acfix-kw.com,,not-offered,,none,excluded,,service not offered: home electrician
 مركز صيانة سامسونج الكويت,170,27,,semrush:zat-fix.com,,competitor-brand,,none,excluded,,competitor-brand / brand agent (navigational; we are not an agent)
-تصليح ثلاجات حولي,140,11,,semrush:airconditioner-technician.com ; semrush:kuwaitrepair.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
+تصليح ثلاجات حولي,140,11,,semrush:airconditioner-technician.com ; semrush:kuwaitrepair.com,,not-offered,fridge,secondary,included,/services/fridge-repair/,owner 2026-12-08: service / nationality pages confirmed
 تصليح غسالات lg,140,6,,semrush:zat-fix.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
-صيانة ثلاجات,140,13,,semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
-فني تصليح ثلاجات,140,11,,semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
-فني تكييف هندي,140,22,,semrush:airconditioner-technician.com ; semrush:www.acrepairkuwait.com,,deferred,,none,deferred,,technician nationality — waiting for owner answer (asked 2026-12-08)
-فني تكييف هندي بالكويت,140,19,,semrush:airconditioner-technician.com ; semrush:fixackuwait.com ; semrush:kuwaitrepair.com ; semrush:www.acrepairkuwait.com,,deferred,,none,deferred,,technician nationality — waiting for owner answer (asked 2026-12-08)
+صيانة ثلاجات,140,13,,semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,fridge,secondary,included,/services/fridge-repair/,owner 2026-12-08: service / nationality pages confirmed
+فني تصليح ثلاجات,140,11,,semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,fridge,secondary,included,/services/fridge-repair/,owner 2026-12-08: service / nationality pages confirmed
+فني تكييف هندي,140,22,,semrush:airconditioner-technician.com ; semrush:www.acrepairkuwait.com,,deferred,ind,primary,included,/services/indian-ac-technician/,owner 2026-12-08: service / nationality pages confirmed
+فني تكييف هندي بالكويت,140,19,,semrush:airconditioner-technician.com ; semrush:fixackuwait.com ; semrush:kuwaitrepair.com ; semrush:www.acrepairkuwait.com,,deferred,ind,secondary,included,/services/indian-ac-technician/,owner 2026-12-08: service / nationality pages confirmed
 وكيل lg الكويت,140,21,,semrush:zat-fix.com,,competitor-brand,,none,excluded,,competitor-brand / brand agent (navigational; we are not an agent)
-coolex company kuwait,110,20,,semrush:www.syanatakeef.com,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
+coolex company kuwait,110,20,,semrush:www.syanatakeef.com,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
 heating and cooling near me,110,54,,semrush:rabwaglobalac.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
 hvac maintenance,110,16,,semrush:www.syanatakeef.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
-تصليح ثلاجات السالمية,110,15,,semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
-تصليح ثلاجات الفحيحيل,110,12,,semrush:acfix-kw.com ; semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
+تصليح ثلاجات السالمية,110,15,,semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,fridge,secondary,included,/services/fridge-repair/,owner 2026-12-08: service / nationality pages confirmed
+تصليح ثلاجات الفحيحيل,110,12,,semrush:acfix-kw.com ; semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,fridge,secondary,included,/services/fridge-repair/,owner 2026-12-08: service / nationality pages confirmed
 تصليح دراجات,110,23,,semrush:acfix-kw.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
 رقم شركة ال جي الكويت,110,13,,semrush:zat-fix.com,,competitor-brand,,none,excluded,,competitor-brand / brand agent (navigational; we are not an agent)
-صيانة البابطين,110,11,,semrush:zat-fix.com,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-صيانة الغانم تكييف,110,13,,semrush:kuwaitrepair.com ; semrush:rabwaglobalac.com ; semrush:www.acrepairkuwait.com ; semrush:www.syanatakeef.com,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-صيانة تكييف الغانم,110,17,,semrush:kuwaitrepair.com ; semrush:rabwaglobalac.com ; semrush:www.syanatakeef.com,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-صيانة سامسونج,110,20,,semrush:zat-fix.com,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
+صيانة البابطين,110,11,,semrush:zat-fix.com,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+صيانة الغانم تكييف,110,13,,semrush:kuwaitrepair.com ; semrush:rabwaglobalac.com ; semrush:www.acrepairkuwait.com ; semrush:www.syanatakeef.com,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+صيانة تكييف الغانم,110,17,,semrush:kuwaitrepair.com ; semrush:rabwaglobalac.com ; semrush:www.syanatakeef.com,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+صيانة سامسونج,110,20,,semrush:zat-fix.com,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
 قطع غيار تكييف مركزي,110,7,,semrush:airconditioner-technician.com ; semrush:www.syanatakeef.com,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
 قطع غيار غسالات,110,10,,semrush:zat-fix.com ; semrush:فني-تكييف-الكويت.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
 كهربائي الفردوس,110,7,,semrush:homeappliancerepairkuwait.com,,not-offered,,none,excluded,,service not offered: home electrician
@@ -483,21 +483,21 @@ car ac repair near me,90,10,,semrush:rabwaglobalac.com,,not-offered,,none,exclud
 تصليح نشافات الكويت,90,8,,semrush:zat-fix.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
 سنترال جابر العلي,90,14,,semrush:kuwaitrepair.com,,junk,,none,excluded,,"ambiguous / navigational (place, telephone exchange or one generic word)"
 ac service,70,17,,semrush:airconditioner-technician.com ; semrush:homeappliancerepairkuwait.com ; semrush:rabwaglobalac.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
-صيانة سامسونج الكويت,70,17,,semrush:zat-fix.com,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-قطع غيار سامسونج الكويت,70,9,,semrush:zat-fix.com,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
+صيانة سامسونج الكويت,70,17,,semrush:zat-fix.com,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+قطع غيار سامسونج الكويت,70,9,,semrush:zat-fix.com,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
 fridge repair kuwait,50,17,,semrush:homeappliancerepairkuwait.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
 heating and cooling,50,45,,semrush:airconditioner-technician.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
-تصليح ثلاجات بالجهراء,50,9,,semrush:kuwaitrepair.com ; semrush:www.acrepairkuwait.com ; semrush:zat-fix.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
+تصليح ثلاجات بالجهراء,50,9,,semrush:kuwaitrepair.com ; semrush:www.acrepairkuwait.com ; semrush:zat-fix.com,,not-offered,fridge,secondary,included,/services/fridge-repair/,owner 2026-12-08: service / nationality pages confirmed
 تصليح مكيف السيارة,50,11,,semrush:kuwaitrepair.com,,not-offered,,none,excluded,,service not offered: car AC
 ac replacement,40,29,,semrush:airconditioner-technician.com ; semrush:homeappliancerepairkuwait.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
 air conditioning installation,40,20,,semrush:فني-مكيفات-الكويت.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
 aircon installation,40,23,,semrush:rabwaglobalac.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
 car air conditioner repair near me,40,8,,semrush:rabwaglobalac.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
 vehicle ac repair,40,20,,semrush:airconditioner-technician.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
-تصليح ثلاجات خيطان,40,9,,semrush:zat-fix.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
-تصليح غسالات الفروانيه,40,23,,semrush:kuwaitrepair.com ; semrush:zat-fix.com ; semrush:فني-تكييف-الكويت.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
+تصليح ثلاجات خيطان,40,9,,semrush:zat-fix.com,,not-offered,fridge,secondary,included,/services/fridge-repair/,owner 2026-12-08: service / nationality pages confirmed
+تصليح غسالات الفروانيه,40,23,,semrush:kuwaitrepair.com ; semrush:zat-fix.com ; semrush:فني-تكييف-الكويت.com,,not-offered,washing,secondary,included,/services/washing-machine-repair/,owner 2026-12-08: service / nationality pages confirmed
 تكييف الهواء,40,23,,semrush:فني-مكيفات-الكويت.com,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
-صيانة غسالات سامسونج الكويت,40,3,,semrush:zat-fix.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
+صيانة غسالات سامسونج الكويت,40,3,,semrush:zat-fix.com,,not-offered,washing,secondary,included,/services/washing-machine-repair/,owner 2026-12-08: service / nationality pages confirmed
 ac complaint,30,19,,semrush:homeappliancerepairkuwait.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
 ac installation,30,9,,semrush:acfix-kw.com ; semrush:homeappliancerepairkuwait.com ; semrush:rabwaglobalac.com ; semrush:فني-مكيفات-الكويت.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
 ac repair services,30,12,,semrush:airconditioner-technician.com ; semrush:homeappliancerepairkuwait.com ; semrush:rabwaglobalac.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
@@ -505,21 +505,21 @@ aircon technician,30,20,,semrush:airconditioner-technician.com ; semrush:rabwagl
 car ac repair,30,13,,semrush:airconditioner-technician.com ; semrush:rabwaglobalac.com,,not-offered,,none,excluded,,service not offered: car AC
 car ac repair kuwait,30,19,,semrush:airconditioner-technician.com ; semrush:rabwaglobalac.com,,not-offered,,none,excluded,,service not offered: car AC
 commercial hvac,30,17,,semrush:www.syanatakeef.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
-coolex ac kuwait,30,11,,semrush:www.syanatakeef.com,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-coolex kuwait number,30,13,,semrush:www.syanatakeef.com,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
+coolex ac kuwait,30,11,,semrush:www.syanatakeef.com,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+coolex kuwait number,30,13,,semrush:www.syanatakeef.com,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
 daewoo microwave service center in kuwait,30,11,,semrush:homeappliancerepairkuwait.com ; semrush:zat-fix.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
 fridge service,30,6,,semrush:homeappliancerepairkuwait.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
 hvac companies near me,30,16,,semrush:rabwaglobalac.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
 ice machine repair,30,12,,semrush:homeappliancerepairkuwait.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
 mixer grinder repair in kuwait,30,19,,semrush:homeappliancerepairkuwait.com,,deferred,,none,deferred,,English keyword — Arabic site; revisit for an English version (phase 5)
 الغانم تصليح غسالات,30,28,,semrush:acfix-kw.com ; semrush:zat-fix.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
-تصليح غسالات ال جي,30,5,,semrush:zat-fix.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
-تصليح غسالات السالمية,30,8,,semrush:kuwaitrepair.com ; semrush:www.acrepairkuwait.com ; semrush:zat-fix.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
-تكييف الغانم صيانة,30,16,,semrush:www.acrepairkuwait.com ; semrush:www.syanatakeef.com,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-تكييف يورك الكويت,30,16,,semrush:www.syanatakeef.com,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
+تصليح غسالات ال جي,30,5,,semrush:zat-fix.com,,not-offered,washing,secondary,included,/services/washing-machine-repair/,owner 2026-12-08: service / nationality pages confirmed
+تصليح غسالات السالمية,30,8,,semrush:kuwaitrepair.com ; semrush:www.acrepairkuwait.com ; semrush:zat-fix.com,,not-offered,washing,secondary,included,/services/washing-machine-repair/,owner 2026-12-08: service / nationality pages confirmed
+تكييف الغانم صيانة,30,16,,semrush:www.acrepairkuwait.com ; semrush:www.syanatakeef.com,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+تكييف يورك الكويت,30,16,,semrush:www.syanatakeef.com,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
 شركة الخليجية للتكييف,30,22,,semrush:rabwaglobalac.com,,competitor-brand,,none,excluded,,competitor-brand / brand agent (navigational; we are not an agent)
 صيانة الغانم غسالات,30,17,,semrush:kuwaitrepair.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
-صيانة ثلاجات توشيبا الكويت,30,5,,semrush:zat-fix.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
+صيانة ثلاجات توشيبا الكويت,30,5,,semrush:zat-fix.com,,not-offered,fridge,secondary,included,/services/fridge-repair/,owner 2026-12-08: service / nationality pages confirmed
 قطع غيار غسالات lg,30,10,,semrush:zat-fix.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
 قطع غيار غسالات الكويت,30,4,,semrush:kuwaitrepair.com ; semrush:zat-fix.com,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
 كهربائي جمعية الصليبيه,30,7,,semrush:homeappliancerepairkuwait.com ; semrush:www.acrepairkuwait.com,,not-offered,,none,excluded,,service not offered: home electrician
@@ -534,7 +534,7 @@ mixer grinder repair in kuwait,30,19,,semrush:homeappliancerepairkuwait.com,,def
 اعلان تنظيف مكيفات,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
 افضل كمبروسر مكيف سبليت,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
 اكياس غسيل المكيفات,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
-التنظيف الذاتي لمكيف جنرال,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
+التنظيف الذاتي لمكيف جنرال,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
 بخاخ تنظيف المكيف,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
 بخاخ تنظيف المكيف السبلت,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
 بخاخ تنظيف المكيف الشباك,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
@@ -545,36 +545,36 @@ mixer grinder repair in kuwait,30,19,,semrush:homeappliancerepairkuwait.com,,def
 بخاخ تنظيف مكيف السبلت ساكو,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
 بخاخ تنظيف مكيف شباك,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
 بيع كمبروسر مكيف,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
-تصليح تكييف باكستاني,10-100,,,keyword-planner,,deferred,,none,deferred,,technician nationality — waiting for owner answer (asked 2026-12-08)
+تصليح تكييف باكستاني,10-100,,,keyword-planner,,deferred,pak,secondary,included,/services/pakistani-ac-technician/,owner 2026-12-08: service / nationality pages confirmed
 تصليح مكيفات العاشره,10-100,,,keyword-planner,,deferred,,none,deferred,,review-geo: informal area name not verified
 تصليح مكيفات العزيزية,10-100,,,keyword-planner,,out-of-market,,none,excluded,,out-of-market (Saudi Arabia place/brand)
 تصليح مكيفات المنطقة العاشرة,10-100,,,keyword-planner,,deferred,,none,deferred,,review-geo: informal area name not verified
-تصليح مكيفات باكستاني,10-100,,,keyword-planner,,deferred,,none,deferred,,technician nationality — waiting for owner answer (asked 2026-12-08)
+تصليح مكيفات باكستاني,10-100,,,keyword-planner,,deferred,pak,secondary,included,/services/pakistani-ac-technician/,owner 2026-12-08: service / nationality pages confirmed
 تطبيق غسيل مكيفات,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
 تعليم صيانة المكيفات المنزلية,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
-تنظيف ذاتي مكيف جري,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-تنظيف فلتر تكييف lg,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-تنظيف فلتر مكيف gree,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-تنظيف فلتر مكيف جري,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-تنظيف فلتر مكيف ميديا,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-تنظيف مجرى الماء في المكيف,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-تنظيف مجرى المكيف,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-تنظيف مجرى مكيف السبلت,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-تنظيف مكيف aux,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-تنظيف مكيف gree,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-تنظيف مكيف tcl,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-تنظيف مكيف ال جي انفرتر,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-تنظيف مكيف جري,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-تنظيف مكيف جري الجديد,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-تنظيف مكيف جري ذاتي,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-تنظيف مكيف سامسونج,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-تنظيف مكيف سبليت جنرال,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-تنظيف مكيف ميديا,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
+تنظيف ذاتي مكيف جري,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+تنظيف فلتر تكييف lg,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+تنظيف فلتر مكيف gree,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+تنظيف فلتر مكيف جري,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+تنظيف فلتر مكيف ميديا,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+تنظيف مجرى الماء في المكيف,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+تنظيف مجرى المكيف,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+تنظيف مجرى مكيف السبلت,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+تنظيف مكيف aux,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+تنظيف مكيف gree,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+تنظيف مكيف tcl,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+تنظيف مكيف ال جي انفرتر,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+تنظيف مكيف جري,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+تنظيف مكيف جري الجديد,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+تنظيف مكيف جري ذاتي,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+تنظيف مكيف سامسونج,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+تنظيف مكيف سبليت جنرال,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+تنظيف مكيف ميديا,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
 جراب غسيل التكييف,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
 جهاز تنظيف المكيفات,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
 جهاز تنظيف مكيف السبلت,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
 جهاز تنظيف مكيفات السبلت,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
-رقم صيانة مكيفات tcl,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
+رقم صيانة مكيفات tcl,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
 رقم صيانة مكيفات الجزيرة,10-100,,,keyword-planner,,out-of-market,,none,excluded,,out-of-market (Saudi Arabia place/brand)
 سائل تنظيف المكيفات,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
 سعر الكمبروسر مكيف شباك,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
@@ -584,16 +584,16 @@ mixer grinder repair in kuwait,30,19,,semrush:homeappliancerepairkuwait.com,,def
 شركة غسيل مكيفات بالأحساء,10-100,,,keyword-planner,,out-of-market,,none,excluded,,out-of-market (Saudi Arabia place/brand)
 صور تنظيف مكيفات,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
 صور غسيل مكيفات,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
-صيانة تكييف باور,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-صيانة سبلت توسوت,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-صيانة مكيفات gree,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-صيانة مكيفات tcl,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
+صيانة تكييف باور,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+صيانة سبلت توسوت,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+صيانة مكيفات gree,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+صيانة مكيفات tcl,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
 صيانة مكيفات بترا,10-100,,,keyword-planner,,out-of-market,,none,excluded,,out-of-market (Saudi Arabia place/brand)
-صيانة مكيفات ترين,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-صيانة مكيفات تي سي ال,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
+صيانة مكيفات ترين,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+صيانة مكيفات تي سي ال,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
 صيانة مكيفات شيجو,10-100,,,keyword-planner,,out-of-market,,none,excluded,,out-of-market (Saudi Arabia place/brand)
 صيانه مكيفات نسمه,10-100,,,keyword-planner,,out-of-market,,none,excluded,,out-of-market (Saudi Arabia place/brand)
-طريقه تنظيف مكيف جري,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
+طريقه تنظيف مكيف جري,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
 عقد صيانة مكيفات,10-100,,,keyword-planner,,deferred,,none,deferred,,maintenance contracts — process_claims.maintenance_contracts not confirmed
 غسيل مكيف الاحساء,10-100,,,keyword-planner,,out-of-market,,none,excluded,,out-of-market (Saudi Arabia place/brand)
 غسيل مكيفات بالاحساء,10-100,,,keyword-planner,,out-of-market,,none,excluded,,out-of-market (Saudi Arabia place/brand)
@@ -604,7 +604,7 @@ mixer grinder repair in kuwait,30,19,,semrush:homeappliancerepairkuwait.com,,def
 قطع غيار مكيف شباك,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
 قطع غيار مكيف صحراوي الجزيرة,10-100,,,keyword-planner,,out-of-market,,none,excluded,,out-of-market (Saudi Arabia place/brand)
 قطع غيار مكيفات الجزيرة,10-100,,,keyword-planner,,out-of-market,,none,excluded,,out-of-market (Saudi Arabia place/brand)
-قطع غيار مكيفات دايكن,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
+قطع غيار مكيفات دايكن,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
 قطعة مكيف السبلت,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
 كمبروسر مكيف شباك امريكي,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
 كمكل تنظيف المكيفات,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
@@ -628,13 +628,13 @@ mixer grinder repair in kuwait,30,19,,semrush:homeappliancerepairkuwait.com,,def
 مادة تنظيف مكيف السبلت,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
 مادة غسيل المكيفات,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
 ماكينة تنظيف مكيف سبليت,10-100,,,keyword-planner,,junk,,none,excluded,,"DIY product / shopping / content intent (not a hire intent, lesson D10)"
-مكيف ترين مركزي,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-مكيف جري تنظيف ذاتي,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-مكيف كرافت 24,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
-مكيف وستنجهاوس سبليت 24,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,brand keyword — waiting for owner: which brands are serviced? Never claim to be the agent
+مكيف ترين مركزي,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+مكيف جري تنظيف ذاتي,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+مكيف كرافت 24,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
+مكيف وستنجهاوس سبليت 24,10-100,,,keyword-planner,,competitor-brand,,none,deferred,,"owner 2026-12-08: all brands serviced — brand pages planned after launch (never ""agent"")"
 نموذج عقد صيانة تكييفات,10-100,,,keyword-planner,,deferred,,none,deferred,,maintenance contracts — process_claims.maintenance_contracts not confirmed
 نموذج عقد صيانة مكيفات,10-100,,,keyword-planner,,deferred,,none,deferred,,maintenance contracts — process_claims.maintenance_contracts not confirmed
-ورشه تصليح ثلاجات ومكيفات,10-100,,,keyword-planner,,not-offered,,none,excluded,,service not offered: appliance repair (not AC) — asked owner 2026-12-08
+ورشه تصليح ثلاجات ومكيفات,10-100,,,keyword-planner,,not-offered,fridge,secondary,included,/services/fridge-repair/,owner 2026-12-08: service / nationality pages confirmed
 وكيل مكيف جبسون,10-100,,,keyword-planner,,competitor-brand,,none,excluded,,competitor-brand / brand agent (navigational; we are not an agent)
 وكيل مكيفات,10-100,,,keyword-planner,,competitor-brand,,none,excluded,,competitor-brand / brand agent (navigational; we are not an agent)
 وكيل مكيفات rheem,10-100,,,keyword-planner,,competitor-brand,,none,excluded,,competitor-brand / brand agent (navigational; we are not an agent)

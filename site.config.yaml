@@ -35,11 +35,11 @@ business:                           # NEVER invent anything here
   partner_teams: false              # unknown — never write "only our own technicians" either way
   trust_statement: ""               # not given → no trust line (no "licensed & insured")
   years_in_business: ""             # not given → never mention years
-  warranty_terms: ""                # not given → never mention a warranty
-  technician_nationality: ""        # asked 2026-12-08 (Pakistani / Indian keywords) — no answer yet → those keywords deferred
-  brands_serviced: ""               # not given → never "authorised agent"; brand keywords deferred
+  warranty_terms: "ضمان 14 يومًا على عمل التصليح؛ ضمان القطع الجديدة حسب الشركة المصنعة"   # owner 2026-12-08 ("14 repair work warranty"; sister site uses 14 days)
+  technician_nationality: "pages ok"   # owner 2026-12-08: nationality pages yes. Never claim a nationality on the site until the owner names it
+  brands_serviced: "all"            # owner 2026-12-08: all AC brands + central. Still never "authorised agent"
   reviews: []                       # real reviews with permission only
-  real_photos: false                # uploaded photos are stock previews, not the owner's jobs (decision D-05)
+  real_photos: true                 # owner 2026-12-08: real work clips/photos from the owner's other repo (watermark cropped) — src/assets/real, src/assets/videos
   forbidden_terms:                  # never on the site: claiming to be a brand's agent / service centre
     - "الوكيل المعتمد"
     - "مركز الصيانة المعتمد"
@@ -61,24 +61,24 @@ scope:
     - تعبئة فريون وكشف التسريب
     - تصليح وتبديل الكمبروسر والكباستر والمراوح واللوحة
     - تركيب وفك ونقل المكيفات
+    - تصليح غسالات (owner 2026-12-08)
+    - تصليح ثلاجات وفريزرات (owner 2026-12-08)
   services_not_offered:             # keywords for these are excluded (not AC, or not confirmed)
-    - washing machine repair
-    - fridge and freezer repair
     - car AC repair
     - home electrician
     - selling AC units or spare parts as a shop
-  # asked 2026-12-08: washing machine + fridge repair — no answer yet; move to services if the owner says yes
+  # owner 2026-12-08: washing machine + fridge repair = YES (moved to services)
 
 process_claims:                     # "yes" = owner confirmed → may appear on the site. "" or "no" = never write it.
   home_visit: "yes"                 # owner 2026-12-08 — the technician comes to your home
   open_24_hours: "yes"              # owner 2026-12-08 — 24-hour service (open, NOT an arrival-time promise)
   all_ac_types: "yes"               # owner 2026-12-08 — all AC issues, all technician work
-  free_diagnosis: ""                # free check-up / inspection visit — asked 2026-12-08, no answer
-  visit_fee: ""                     # visit charge amount — not given (never print a price for our visit)
-  same_day_service: ""              # same-day visit — asked, no answer
-  repair_warranty: ""               # warranty on repair / parts — asked, no answer
-  original_parts: ""                # original spare parts — asked, no answer
-  price_before_work: ""             # we tell you the price before starting
+  free_diagnosis: ""                # owner: discussed on the phone → never write "free"
+  visit_fee: ""                     # owner 2026-12-08: discussed on the phone, depends on distance → say exactly that, never a number, never "free"
+  same_day_service: "yes"           # owner 2026-12-08 ("yes, 24 hours service") — same-day visit OK; still NO fixed arrival minutes
+  repair_warranty: "yes"            # owner 2026-12-08: 14 days on repair work; new parts per manufacturer
+  original_parts: "yes"             # owner 2026-12-08
+  price_before_work: "yes"          # owner 2026-12-08
   cleanup_included: ""              # we clean up after the job
   maintenance_contracts: ""         # annual maintenance contracts
   no_pressure: ""                   # no pressure / honest advice
@@ -86,8 +86,9 @@ process_claims:                     # "yes" = owner confirmed → may appear on 
 offer_bar_items:                    # only confirmed facts, in this order
   - "خدمة 24 ساعة"
   - "زيارة منزلية"
-  - "كل أنواع المكيفات"
-  - "جميع مناطق الكويت"
+  - "ضمان 14 يومًا على التصليح"
+  - "قطع غيار أصلية"
+  - "السعر قبل البدء"
 
 lead_capture:
   method: "whatsapp"                # 1-step WhatsApp form (owner 2026-12-08: short form, 1 step)
@@ -107,7 +108,7 @@ design:
   logo: "text-mark"
 
 images:
-  mode: "stock-edited"              # owner uploaded 21 Adobe Stock preview images (240 px tall). Used edited + collaged
+  mode: "real+stock" # owner 2026-12-08: stock images licensed for commercial use; real work media added. Was: "stock-edited"              # owner uploaded 21 Adobe Stock preview images (240 px tall). Used edited + collaged
                                     # as illustrations, never captioned as our jobs. LICENSE them before launch (blocker).
 
 build:

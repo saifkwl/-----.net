@@ -258,3 +258,14 @@ table.data { width: 100%; border-collapse: collapse; font-size: .98rem; }
 }
 @media (max-width: 600px) { .section { padding-block: 2.5rem; } h2 { margin-top: 2rem; } .btn-row .btn { flex: 1 1 auto; } }
 @media (max-width: 760px) { .cta-band { background-image: none; } }
+
+/* Real work media (portrait clips/photos) */
+.real-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 1rem; list-style: none; padding: 0; }
+.real { margin: 0; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.real video, .real img { display: block; width: 100%; height: auto; aspect-ratio: 478 / 712; object-fit: cover; background: #0b2a45; border-radius: 0; }
+.real figcaption { padding: .6rem .8rem; font-size: .9rem; color: var(--muted); }
+.real figcaption b { color: var(--navy); }
+.real--inline { max-width: 300px; margin: 1.2rem 0; }
+.section--navy .real { border-color: rgba(191,227,245,.2); }
+.place-list { display: flex; flex-wrap: wrap; gap: .45rem; padding: 0; list-style: none; }
+.place-list li { background: var(--surface-2, #eef4f8); border-radius: 999px; padding: .3rem .8rem; font-size: .95rem; }

@@ -23,13 +23,13 @@ interface Props {
   faqs?: { q: string; a: string }[]; faqHeading?: string;
   ctaTitle: string; ctaText: string; formHeading?: string; preselect?: string;
   kind?: 'service' | 'article' | 'plain'; serviceName?: string; related?: string[];
-  aside?: boolean; waText?: string;
+  aside?: boolean; waText?: string; appliance?: boolean; areaName?: string;
 }
 const p = Astro.props;
 const path = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`;
 const crumbs = [{ name: 'الرئيسية', url: '/' }, ...p.crumbs];
 const schema: Record<string, unknown>[] = [breadcrumbSchema(crumbs.map((c) => ({ name: c.name, path: c.url })))];
-if (p.kind === 'service') schema.push(serviceSchema({ name: p.serviceName || p.h1, path, description: p.description }));
+if (p.kind === 'service') schema.push(serviceSchema({ name: p.serviceName || p.h1, path, description: p.description, area: p.areaName }));
 if (p.kind === 'article') { const d = updated(path) || '2026-12-08'; schema.push(articleSchema({ headline: p.h1, path, description: p.description, published: d, modified: d })); }
 if (p.faqs?.length) schema.push(faqSchema(p.faqs));
 const wa = waHref(path, p.waText);
@@ -45,7 +45,8 @@ const wa = waHref(path, p.waText);
         <ul class="hero-trust">
           <li><Icon name="clock" />الخط يعمل 24 ساعة</li>
           <li><Icon name="home" />زيارة منزلية</li>
-          <li><Icon name="pin" />كل محافظات الكويت</li>
+          <li><Icon name="check" />ضمان 14 يومًا على التصليح</li>
+          <li><Icon name="check" />السعر قبل البدء</li>
         </ul>
       </div>
       {p.image && (
@@ -67,13 +68,15 @@ const wa = waHref(path, p.waText);
     {p.aside !== false && (
       <aside class="aside-card" aria-label="تواصل مع فني">
         <h2>تحتاج فني الآن؟</h2>
-        <p>اتصل أو أرسل واتساب، واذكر نوع المكيف والمنطقة.</p>
+        <p>{p.appliance ? 'اتصل أو أرسل واتساب، واذكر نوع الجهاز وماركته والمنطقة.' : 'اتصل أو أرسل واتساب، واذكر نوع المكيف والمنطقة.'}</p>
         {telHref && <a class="btn btn--call" href={telHref}><Icon name="phone" /> <bdi dir="ltr">{phoneLocal}</bdi></a>}
         {wa && <a class="btn btn--wa" href={wa} target="_blank" rel="noopener"><Icon name="wa" /> واتساب</a>}
         <ul>
           <li><Icon name="check" />الخط يعمل 24 ساعة</li>
           <li><Icon name="check" />الفني يزورك في البيت</li>
-          <li><Icon name="check" />سبليت، شباك، مركزي، وحدات</li>
+          <li><Icon name="check" />قطع غيار أصلية</li>
+          <li><Icon name="check" />ضمان 14 يومًا على عمل التصليح</li>
+          {!p.appliance && <li><Icon name="check" />كل الماركات: سبليت، شباك، مركزي، وحدات</li>}
         </ul>
       </aside>
     )}
