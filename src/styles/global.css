@@ -267,3 +267,5 @@ table.data { width: 100%; border-collapse: collapse; font-size: .98rem; }
 .real figcaption b { color: var(--navy); }
 .real--inline { max-width: 300px; margin: 1.2rem 0; }
 .section--navy .real { border-color: rgba(191,227,245,.2); }
+.place-list { display: flex; flex-wrap: wrap; gap: .45rem; padding: 0; list-style: none; }
+.place-list li { background: var(--surface-2, #eef4f8); border-radius: 999px; padding: .3rem .8rem; font-size: .95rem; }

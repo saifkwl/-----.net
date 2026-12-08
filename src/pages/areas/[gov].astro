@@ -1,0 +1,62 @@
+---
+import Page from '../../layouts/Page.astro';
+import Link from '../../components/Link.astro';
+import InlineCta from '../../components/InlineCta.astro';
+import { governorates, type Gov } from '../../data/governorates';
+import areasCsv from '../../../keywords/areas.csv?raw';
+
+export function getStaticPaths() {
+  return governorates.map((g) => ({ params: { gov: g.slug }, props: { g } }));
+}
+const { g } = Astro.props as { g: Gov };
+const lines = areasCsv.trim().split(/\r?\n/);
+const head = lines[0].split(',');
+const iT = head.indexOf('tier'), iG = head.indexOf('governorate_slug'), iP = head.indexOf('place_ar');
+const places = lines.slice(1).map((l) => l.split(',')).filter((c) => c[iT] === 'core' && c[iG] === g.slug).map((c) => c[iP]);
+const path = `/areas/${g.slug}/`;
+---
+<Page
+  title={g.title} description={g.description} h1={g.h1} answer={g.answer}
+  crumbs={[{ name: 'المناطق', url: '/areas/' }, { name: g.name, url: path }]}
+  image={g.image} imageAlt={`فني تكييف يعمل على وحدة مكيف (صورة توضيحية) — ${g.name}`} chip={g.chip}
+  faqs={g.faqs} faqHeading={`أسئلة من ${g.short}`}
+  ctaTitle={`مكيفك في ${g.short} يحتاج فني؟`} ctaText={`اكتب لنا اسم منطقتك في ${g.name} ونوع المكيف والمشكلة، ونرتب معك موعد الزيارة.`}
+  formHeading={`اطلب فني تكييف في ${g.short}`}
+  kind="service" serviceName={`فني تكييف في ${g.name}`}
+  related={['/services/ac-repair/', '/services/central-ac-repair/', '/services/ac-cleaning/', '/services/ac-maintenance/', '/problems/ac-not-cooling/']}
+>
+  {g.intro.map((t) => <p>{t}</p>)}
+
+  <div class="table-wrap">
+    <table class="data stack">
+      <caption>{g.name} في سطور</caption>
+      <tbody>
+        {g.facts.map(([k, v]) => <tr><th scope="row">{k}</th><td data-label={k}>{v}</td></tr>)}
+      </tbody>
+    </table>
+  </div>
+
+  <h2>{g.homes.h}</h2>
+  {g.homes.p.map((t) => <p>{t}</p>)}
+
+  <h2>{g.ac.h}</h2>
+  <ul>
+    {g.ac.items.map(([t, d]) => <li><strong>{t}:</strong> {d}</li>)}
+  </ul>
+
+  <InlineCta text={`في ${g.short} والمكيف متوقف الآن؟ الخط يعمل 24 ساعة.`} label="اتصل الآن" call />
+
+  <h2>{g.extra.h}</h2>
+  {g.extra.p.map((t) => <p>{t}</p>)}
+
+  <h2>مناطق {g.short} التي نخدمها</h2>
+  <ul class="place-list">
+    {places.map((p) => <li>{p}</li>)}
+  </ul>
+
+  <h2>{g.tip.h}</h2>
+  <p>{g.tip.p}</p>
+
+  <h2>خدماتنا في {g.short}</h2>
+  <p>كل خدماتنا متاحة هنا: <Link to="/services/ac-repair/">تصليح مكيفات</Link>، و<Link to="/services/central-ac-repair/">تصليح تكييف مركزي</Link>، و<Link to="/services/ac-cleaning/">تنظيف مكيفات</Link>، و<Link to="/services/ac-gas-refill/">تعبئة فريون</Link>، و<Link to="/services/washing-machine-repair/">تصليح غسالات</Link> و<Link to="/services/fridge-repair/">تصليح ثلاجات</Link>. للمقارنة بين المحافظات راجع <Link to="/areas/">كل مناطق الكويت</Link>.</p>
+</Page>
