@@ -20,3 +20,6 @@
 | D-16 | 2026-12-08 | Washing machine + fridge repair now offered → 2 service pages; D-09 superseded for appliances | Owner answer |
 | D-17 | 2026-12-08 | Governorate pages = one template + per-governorate data (intro, facts, homes, AC list, extra, tip, FAQs) | Unique ratio 0.6–0.7, avoids swapped-name doorway pages |
 | D-18 | 2026-12-08 | No prices on appliance pages (no researched Kuwait range yet); only "price before work" | Never invent prices |
+| D-19 | 2026-12-08 | AC topical authority first; appliance pages kept but no new ones until AC registry is built | Owner instruction |
+| D-20 | 2026-12-08 | 13 AC pages without keyword-file volume added (source=claude-research) for topic coverage; 7 brand pages + hub | Owner: cover AC fully; brand keywords had volume (Coolex 1000) |
+| D-21 | 2026-12-08 | Nationality pages say "team includes", never guarantee a nationality per visit | Owner: "both indian, pakistan as team" |
