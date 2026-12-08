@@ -1,0 +1,4 @@
+# /problems/ac-error-codes/ — research note (2026-12-08)
+- Codes are brand/model specific; same code means different things across brands → no universal table; find the model number + service manual (manufacturer manuals: LG, Midea, Daikin on manualslib; Senville PC 04 help page https://help.senville.com/support/solutions/articles/151000213929-error-code-pc-04-inverter-compressor-drive-error).
+- Common code families (examples, wording "في بعض الماركات"): communication between indoor/outdoor PCB (e.g. Midea-family "EH 0"/"E1"-type), sensor faults, fan speed out of range (e.g. EC 07 in some Midea-family units), inverter compressor drive (PC 04 in Midea-family; LG CH21 = inverter PCB/IPM overcurrent), voltage protection, refrigerant leak detection codes (ACDirect summary).
+- Safe owner steps: note the code, power off at breaker a few minutes, restart once; if it returns, send code + model to technician. Don't open units (capacitor charge, T8).
