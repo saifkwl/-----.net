@@ -51,7 +51,7 @@ No public capacitor/contactor price found → do not print one.
 - No price basis or date.
 
 ## Business facts allowed (site.config.yaml)
-Phone/WhatsApp 9808 2881; line open 24 hours; technician visits the home; all AC types (split, window, central, package, concealed, desert cooler per scope). Not confirmed: free check, visit fee, same-day/arrival time, warranty, original parts, price-before-work, clean-up, contracts, brands, nationality.
+Phone/WhatsApp 9808 2881; line open 24 hours; technician visits the home; all AC types (split, window, central, package, concealed, desert cooler per scope). Not confirmed: free check, visit fee, same-day/arrival time, warranty, original parts, price-before-work, clean-up, contracts, brands, nationality. — UPDATE 2026-12-08: owner confirmed warranty (14 days), original parts, price-before-work, same-day, nationality (Pakistani + Indian team); see site.config.yaml.
 
 ## Added 2026-12-08 (batch 2)
 | # | Fact | Source |

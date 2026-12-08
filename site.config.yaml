@@ -35,8 +35,8 @@ business:                           # NEVER invent anything here
   partner_teams: false              # unknown — never write "only our own technicians" either way
   trust_statement: ""               # not given → no trust line (no "licensed & insured")
   years_in_business: ""             # not given → never mention years
-  warranty_terms: "ضمان 14 يومًا على عمل التصليح؛ ضمان القطع الجديدة حسب الشركة المصنعة"   # owner 2026-12-08 ("14 repair work warranty"; sister site uses 14 days)
-  technician_nationality: "pages ok"   # owner 2026-12-08: nationality pages yes. Never claim a nationality on the site until the owner names it
+  warranty_terms: "14 days on repair work (owner confirmed 14 = days, 2026-12-08); new parts per manufacturer"
+  technician_nationality: "Pakistani and Indian technicians in the team"   # owner 2026-12-08: "both indian, pakistan as team"
   brands_serviced: "all"            # owner 2026-12-08: all AC brands + central. Still never "authorised agent"
   reviews: []                       # real reviews with permission only
   real_photos: true                 # owner 2026-12-08: real work clips/photos from the owner's other repo (watermark cropped) — src/assets/real, src/assets/videos
