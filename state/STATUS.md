@@ -21,6 +21,8 @@
    sitemap `sitemap-index.xml` submitted 2026-12-08. URL-inspection "Request indexing" quota was used up by another site →
    owner may request home + /services/ac-repair/, /services/central-ac-repair/, /services/ac-technician-24-hours/,
    /areas/, /services/ac-cleaning/ on a later day. Bing Webmaster: import from Search Console (not done yet).
+   **Indexing check 2026-12-08 (live):** home, /services/ac-repair/, /areas/ → 200, `index, follow`, canonical = self,
+   robots.txt `Allow: /` + Sitemap line, sitemap has 41 URLs. Nothing blocks indexing; Google just needs time.
    Competitor study: `state/research/competitor-same-name-com.md` (topic gaps for later batches).
 2. **Batch 4 part 2 (AC authority)** — research note first, then page, ≥ 900 words, link backfill:
    `/guides/` hub (build first, guides need it), `/guides/ac-tonnage-guide/`, `/guides/repair-or-replace-ac/`,
@@ -44,6 +46,7 @@ stock images: commercially licensed, no comment needed.
 - [ ] Cloudflare Pages: connect repo, custom domain (punycode), www → root redirect (`playbook/cloudflare-setup.md`).
 
 ## Session log
+- 2026-12-08 (late): live indexing re-checked (all OK). Side task for owner: fannialkuwait.com repo got a PRIORITY #1 note (AC design/conversion audit, next chat there) + patterns-only reference doc (saifkwl/fannialkuwait.com PRs #39, #40). No change to this site.
 | Date | What | Branch / commit |
 |---|---|---|
 | 2026-12-08 | Search Console verified (HTML file, QA skips google*.html), sitemap submitted; handoff updated. Next chat: batch 4 part 2. | claude/eager-darwin-2v7vze |
