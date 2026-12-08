@@ -4,3 +4,4 @@
 - Replacement must match µF rating and voltage rating (label on capacitor) — standard practice in manufacturer service guides; dual capacitors have C / HERM / FAN terminals.
 - Kuwait term: المكثف (الكباستر); config spelling الكباستر.
 - No public capacitor price found → none printed.
+- Inverter units: compressor driven by inverter board/IPM (not a run capacitor); many outdoor fans are DC motors driven by the board (ACDirect inverter guide, services-inverter-ac-repair.md).
