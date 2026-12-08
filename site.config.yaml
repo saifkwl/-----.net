@@ -12,7 +12,7 @@ site:
   direction: "rtl"
   country: "KW"
   currency: "KWD"                   # prices in Kuwaiti dinar (د.ك)
-  launch_mode: "preview"            # preview = whole site noindex | live = indexable (switch only when the owner says launch)
+  launch_mode: "live"               # preview = whole site noindex | live = indexable (switch only when the owner says launch)
   trailing_slash: "always"          # do not change
 
 business:                           # NEVER invent anything here
