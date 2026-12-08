@@ -4,3 +4,4 @@
 - Frost-free not cooling: evaporator fan or defrost system (heater, thermostat/sensor, timer/board); compressor running but no cooling → frosted coil or fan; unplug before opening: https://www.ifixit.com/Wiki/Refrigerator_Not_Cooling
 - Dirty condenser coils make the compressor run longer (general, iFixit / manufacturer care guides).
 - No prices researched → "price before work" only.
+- Closed fridge keeps food cold about 4 hours in a power outage (USDA): https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/keep-your-food-safe-during-emergencies

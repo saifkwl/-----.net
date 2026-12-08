@@ -35,3 +35,4 @@ collage-services · collage-areas (for /areas/) · collage-gas (spare). `band-du
 | src/assets/real/ac-outdoor-fan-motor-running.jpg + videos/…mp4 | outdoor fan motor test | home, split-ac-repair |
 | src/assets/real/ac-fan-motor-workshop.jpg, ac-outdoor-unit-fan-motor.jpg | fan motor repair | home, ac-repair |
 Captions: "من أعمالنا الفعلية" (true — owner's own work). Stock images stay labelled صورة توضيحية.
+- gauges-dark(.jpg/-sq): shows a CAR engine bay → DO NOT USE (car AC not offered). Lesson F12.

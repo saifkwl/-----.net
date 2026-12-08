@@ -49,11 +49,12 @@ export function breadcrumbSchema(items: { name: string; path: string }[]) {
   };
 }
 
-export function serviceSchema(o: { name: string; path: string; description: string; serviceType?: string }) {
+export function serviceSchema(o: { name: string; path: string; description: string; serviceType?: string; area?: string }) {
   return clean({
     '@context': 'https://schema.org', '@type': 'Service',
     name: o.name, serviceType: o.serviceType || o.name, description: o.description,
-    url: `${SITE_URL}${o.path}`, provider: { '@id': BUSINESS_ID }, areaServed: areaServed(),
+    url: `${SITE_URL}${o.path}`, provider: { '@id': BUSINESS_ID },
+    areaServed: o.area ? { '@type': 'AdministrativeArea', name: o.area } : areaServed(),
   });
 }
 

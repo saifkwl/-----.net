@@ -18,11 +18,11 @@ const path = `/areas/${g.slug}/`;
 <Page
   title={g.title} description={g.description} h1={g.h1} answer={g.answer}
   crumbs={[{ name: 'المناطق', url: '/areas/' }, { name: g.name, url: path }]}
-  image={g.image} imageAlt={`فني تكييف يعمل على وحدة مكيف (صورة توضيحية) — ${g.name}`} chip={g.chip}
+  image={g.image} imageAlt={g.imageAlt} chip={g.chip}
   faqs={g.faqs} faqHeading={`أسئلة من ${g.short}`}
-  ctaTitle={`مكيفك في ${g.short} يحتاج فني؟`} ctaText={`اكتب لنا اسم منطقتك في ${g.name} ونوع المكيف والمشكلة، ونرتب معك موعد الزيارة.`}
+  ctaTitle={`مكيفك في ${g.short} يحتاج إلى فني؟`} ctaText={`اكتب لنا اسم منطقتك في ${g.name} ونوع المكيف والمشكلة، ونرتب معك موعد الزيارة.`}
   formHeading={`اطلب فني تكييف في ${g.short}`}
-  kind="service" serviceName={`فني تكييف في ${g.name}`}
+  kind="service" serviceName={`فني تكييف في ${g.name}`} areaName={g.name}
   related={['/services/ac-repair/', '/services/central-ac-repair/', '/services/ac-cleaning/', '/services/ac-maintenance/', '/problems/ac-not-cooling/']}
 >
   {g.intro.map((t) => <p>{t}</p>)}
