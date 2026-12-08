@@ -52,3 +52,10 @@ No public capacitor/contactor price found → do not print one.
 
 ## Business facts allowed (site.config.yaml)
 Phone/WhatsApp 9808 2881; line open 24 hours; technician visits the home; all AC types (split, window, central, package, concealed, desert cooler per scope). Not confirmed: free check, visit fee, same-day/arrival time, warranty, original parts, price-before-work, clean-up, contracts, brands, nationality.
+
+## Added 2026-12-08 (batch 2)
+| # | Fact | Source |
+|---|---|---|
+| T11 | R-32, R-410A (and R-22) are not interchangeable and must never be mixed; each unit uses the refrigerant on its label. A unit that needs gas every year has a leak — the leak is the repair. | https://www.lennox.com/residential/buyers-guide/guide-to-hvac/glossary/r-32-refrigerant ; https://www.achrnews.com/articles/164669-r-454b-shortage-is-no-excuse-for-mixing-refrigerants ; https://daikincomfort.com/blog-detail/5-reasons--why-a-new-r-32-hvac-system-may-outshine-r-410a-hvac-system-repairs |
+| T12 | A packaged (single-package) unit has all major assemblies in one outdoor cabinet, most often on a roof | https://www.regulations.doe.gov/product-lookup/central-air-conditioners/single-package ; https://www.aaon.com/resources/what-is-rtu-in-hvac ; https://www.trane.com/commercial/north-america/us/en/about-us/newsroom/glossary/packaged-unit.html |
+| T13 | Window AC must be level or tilted ¼–½ inch toward the outside; level/inward tilt makes condensate leak into the room; rear drain hole/channels clog; gaps around the window let humid air condense on the front | https://products.geappliances.com/appliance/gea-support-search-content?contentId=16756 ; https://www.lg.com/us/support/help-library/water-leaks-from-unit-room-air-conditioner--20150896351952 ; https://www.searspartsdirect.com/diy/article/troubleshooting-a-leaking-room-air-conditioner |
