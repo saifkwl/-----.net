@@ -1,0 +1,13 @@
+---
+// HeroCta.astro — Call + WhatsApp directly under the H1 / quick answer on EVERY page (QA no-hero-cta, mobile cta-below-fold).
+// Urgent service → Call first and primary.
+import Icon from './Icon.astro';
+import { telHref, phoneLocal, waHref } from '../config/site';
+interface Props { waText?: string }
+const { waText } = Astro.props;
+const wa = waHref(Astro.url.pathname, waText);
+---
+<div class="btn-row hero-cta">
+  {telHref && <a class="btn btn--call" href={telHref}><Icon name="phone" /> اتصل الآن <bdi dir="ltr">{phoneLocal}</bdi></a>}
+  {wa && <a class="btn btn--wa" href={wa} target="_blank" rel="noopener"><Icon name="wa" /> واتساب</a>}
+</div>

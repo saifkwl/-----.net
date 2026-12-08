@@ -1,0 +1,35 @@
+---
+import Icon from './Icon.astro';
+import Link from './Link.astro';
+import { site, telHref, phoneLocal } from '../config/site';
+import { isBuilt } from '../lib/registry';
+const nav = [
+  ['/services/ac-repair/', 'تصليح المكيفات'],
+  ['/services/central-ac-repair/', 'التكييف المركزي'],
+  ['/services/ac-maintenance/', 'الصيانة'],
+  ['/services/', 'كل الخدمات'],
+  ['/areas/', 'المناطق'],
+  ['/prices/', 'الأسعار'],
+].filter(([h]) => isBuilt(h));
+---
+<header class="site-header">
+  <div class="wrap site-header__in">
+    <a class="logo" href="/" aria-label={`${site.site_name} — الرئيسية`}>
+      <img src="/favicon.svg" width="40" height="40" alt="" />
+      <span><b>فني تكييف</b> الكويت</span>
+    </a>
+    <nav class="nav" aria-label="القائمة الرئيسية">
+      {nav.map(([h, t]) => <Link to={h}>{t}</Link>)}
+    </nav>
+    <div class="header-actions">
+      {telHref && <a class="btn btn--call btn--sm header-call" href={telHref} aria-label={`اتصل ${phoneLocal}`}><Icon name="phone" /><bdi dir="ltr">{phoneLocal}</bdi></a>}
+      <details class="menu">
+        <summary aria-label="فتح القائمة"><Icon name="menu" /></summary>
+        <nav class="menu__panel" aria-label="قائمة الجوال">
+          {nav.map(([h, t]) => <Link to={h}>{t}</Link>)}
+          <Link to="/contact/">تواصل معنا</Link>
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,7 @@
+---
+interface Props { steps: { t: string; d: string }[]; ordered?: boolean }
+const { steps } = Astro.props;
+---
+<ol class="steps">
+  {steps.map((s, i) => <li><span class="steps__n" aria-hidden="true">{i + 1}</span><div><h3>{s.t}</h3><p>{s.d}</p></div></li>)}
+</ol>

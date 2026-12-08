@@ -1,0 +1,200 @@
+---
+import Base from '../layouts/Base.astro';
+import HeroCta from '../components/HeroCta.astro';
+import StockImage from '../components/StockImage.astro';
+import Icon from '../components/Icon.astro';
+import Link from '../components/Link.astro';
+import Steps from '../components/Steps.astro';
+import Faq from '../components/Faq.astro';
+import EstimateForm from '../components/EstimateForm.astro';
+import CtaBand from '../components/CtaBand.astro';
+import PriceTable from '../components/PriceTable.astro';
+import { faqSchema } from '../lib/schema';
+import { isBuilt } from '../lib/registry';
+
+const title = 'فني تكييف الكويت 24 ساعة | تصليح وصيانة المكيفات في البيت';
+const description = 'فني تكييف الكويت: تصليح وصيانة مكيفات سبليت وشباك ومركزي في بيتك، في كل المحافظات. الخط يعمل 24 ساعة. اتصل أو واتساب 9808 2881.';
+const go = (url: string, fallback = '/services/ac-repair/') => (isBuilt(url) ? url : fallback);
+
+const symptoms = [
+  { icon: 'snow', t: 'المكيف لا يبرد', d: 'يشتغل لكن الهواء فاتر أو حار.', url: go('/problems/ac-not-cooling/') },
+  { icon: 'drop', t: 'المكيف ينقط ماء', d: 'ماء من الوحدة الداخلية على الجدار أو الأرض.', url: go('/problems/ac-water-leak/') },
+  { icon: 'bolt', t: 'المكيف يفصل', d: 'يطفي فجأة أو يطيّح قاطع الكهرباء.', url: go('/problems/ac-tripping/') },
+  { icon: 'fan', t: 'صوت عالٍ أو رائحة', d: 'طقطقة، أزيز، أو رائحة حرق أو رطوبة.', url: go('/problems/ac-noise/') },
+  { icon: 'gauge', t: 'المركزي يبرد غرفة دون أخرى', d: 'توزيع الهواء غير متساوٍ بين الغرف.', url: go('/services/central-ac-repair/') },
+  { icon: 'tool', t: 'صيانة قبل الصيف', d: 'فحص وتنظيف قبل موسم الحر والغبار.', url: go('/services/ac-maintenance/') },
+] as const;
+
+const services = [
+  { img: 'tech-screwdriver-split', t: 'تصليح مكيفات', d: 'تشخيص العطل في السبليت والشباك والوحدات، ثم الإصلاح.', url: '/services/ac-repair/' },
+  { img: 'gauges-rooftop-units', t: 'فني تكييف مركزي', d: 'الثرموستات، البلاور، الدكت، والوحدة الخارجية للتكييف المركزي.', url: '/services/central-ac-repair/' },
+  { img: 'indoor-split-cleaning', t: 'صيانة مكيفات', d: 'فلاتر، كويلات، تصريف، وقراءة ضغط الفريون قبل أن يتعطل المكيف.', url: '/services/ac-maintenance/' },
+  { img: 'multimeter-condenser', t: 'فني تكييف 24 ساعة', d: 'الخط يرد ليلًا ونهارًا، والجمعة والعطل، ونتفق معك على وقت الزيارة.', url: '/services/ac-technician-24-hours/' },
+].filter((s) => isBuilt(s.url));
+
+const faqs = [
+  { q: 'هل تعملون 24 ساعة؟', a: 'نعم، خط الاتصال وواتساب على الرقم 9808 2881 يعمل 24 ساعة كل أيام الأسبوع، بما فيها الجمعة والعطل. وقت وصول الفني يُتفق عليه في المكالمة حسب منطقتك وعدد الطلبات، ولا نذكر وقتًا ثابتًا لا نستطيع الالتزام به.' },
+  { q: 'هل يأتي الفني إلى البيت؟', a: 'نعم، الخدمة زيارة منزلية: الفني يأتي إلى بيتك أو شقتك ومعه أدوات الفحص مثل ساعات قياس الضغط وجهاز قياس الكهرباء، ويفحص الوحدة الداخلية والخارجية في مكانها.' },
+  { q: 'ما المناطق التي تغطونها؟', a: 'نغطي محافظات الكويت الست: العاصمة، حولي، الفروانية، الأحمدي، الجهراء، ومبارك الكبير. اكتب اسم منطقتك أو القطعة في رسالة واتساب لنرتب الزيارة.' },
+  { q: 'ما المعلومات التي أرسلها لتسريع التشخيص؟', a: 'أرسل نوع المكيف (سبليت، شباك، مركزي، وحدة)، والمشكلة كما تراها، ومنذ متى بدأت، والمنطقة. صورة للملصق على الوحدة أو لرمز الخطأ على الشاشة تساعد الفني كثيرًا.' },
+];
+
+const steps = [
+  { t: 'اتصل أو أرسل واتساب', d: 'على 9808 2881 في أي ساعة. اذكر نوع المكيف والمشكلة والمنطقة.' },
+  { t: 'نتفق على موعد الزيارة', d: 'نحدد معك وقتًا مناسبًا، ونخبرك بما يحتاجه الفني للوصول إلى الوحدات.' },
+  { t: 'الفني يفحص في بيتك', d: 'يقيس الكهرباء والضغط، ويفحص الفلاتر والتصريف والوحدة الخارجية.' },
+  { t: 'يشرح العطل ثم يصلح', d: 'يشرح لك سبب المشكلة والحل المقترح.' },
+];
+---
+<Base title={title} description={description} schema={[faqSchema(faqs)]}>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="kicker"><Icon name="snow" /> تصليح وصيانة المكيفات في كل الكويت</span>
+        <h1>فني تكييف الكويت <em>يزورك في البيت</em> — والخط يعمل 24 ساعة</h1>
+        <p class="quick-answer">فني تكييف الكويت لتصليح وصيانة كل أنواع المكيفات: سبليت، شباك، مركزي، ووحدات. الفني يأتي إلى بيتك في أي محافظة، ويفحص العطل ويصلحه. اتصل أو أرسل واتساب على <bdi dir="ltr">9808 2881</bdi> في أي وقت.</p>
+        <HeroCta />
+        <ul class="hero-trust">
+          <li><Icon name="clock" />خط يعمل 24 ساعة</li>
+          <li><Icon name="home" />زيارة منزلية</li>
+          <li><Icon name="snow" />كل أنواع المكيفات</li>
+          <li><Icon name="pin" />المحافظات الست</li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <StockImage name="collage-home-hero" alt="فنيو تكييف يفحصون وحدات سبليت خارجية بساعات قياس الضغط وجهاز قياس الكهرباء (صور توضيحية)" eager class="stock--bare" sizes="(max-width: 900px) 90vw, 560px" />
+        <span class="float-chip chip-a" aria-hidden="true"><Icon name="gauge" /> قياس ضغط الفريون</span>
+        <span class="float-chip chip-b" aria-hidden="true"><Icon name="bolt" /> فحص الكهرباء والمكثف</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">ابدأ من المشكلة</p>
+        <h2>ما مشكلة مكيفك الآن؟</h2>
+        <p>اختر أقرب وصف لما تراه. كل صفحة تشرح الأسباب المعتادة، وما تستطيع فحصه بنفسك بأمان، ومتى تحتاج فني تكييف.</p>
+      </div>
+      <ul class="cards">
+        {symptoms.map((s) => (
+          <li class="card">
+            <span class="card__icon"><Icon name={s.icon} /></span>
+            <h3><Link to={s.url}>{s.t}</Link></h3>
+            <p>{s.d}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--frost">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">خدماتنا</p>
+        <h2>خدمات فني التكييف في الكويت</h2>
+        <p>نعمل على المكيفات المنزلية بكل أنواعها. لا نبيع مكيفات أو قطعًا منفصلة، ولا نصلح الغسالات أو الثلاجات أو مكيفات السيارات.</p>
+      </div>
+      <ul class="cards">
+        {services.map((s) => (
+          <li class="card card--img">
+            <StockImage name={s.img} alt={`${s.t} — صورة توضيحية`} sizes="(max-width: 600px) 90vw, 280px" />
+            <div class="card__body">
+              <h3><a href={s.url}>{s.t}</a></h3>
+              <p>{s.d}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+      <p><Link to="/services/">كل خدمات التكييف</Link></p>
+    </div>
+  </section>
+
+  <section class="section section--navy">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>لماذا تتعطل المكيفات في الكويت أكثر من غيرها؟</h2>
+        <p>المكيف في الكويت يشتغل ساعات طويلة في حر شديد وغبار متكرر، فتتعب الأجزاء أسرع. هذه أرقام من مصادر رسمية ومنشورة:</p>
+      </div>
+      <ul class="stats">
+        <li><b><bdi>53.9°</bdi></b><span>أعلى حرارة سُجلت في الكويت (مطربة، يوليو 2016)</span><small>المصدر: الأرصاد / المنظمة العالمية للأرصاد</small></li>
+        <li><b><bdi>67%</bdi></b><span>تقريبًا من كهرباء البيوت تذهب للتكييف، و72% وقت الذروة</span><small>المصدر: دراسة 2025 نشرتها كويت تايمز</small></li>
+        <li><b><bdi>5–15%</bdi></b><span>توفير في استهلاك المكيف عند تبديل فلتر متسخ بفلتر نظيف</span><small>المصدر: وزارة الطاقة الأمريكية</small></li>
+        <li><b><bdi>≈ 8</bdi></b><span>عواصف ترابية في السنة في المتوسط، وأكثرها في مارس</span><small>المصدر: دراسة مناخية منشورة لدى Springer</small></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap media-split">
+      <div>
+        <p class="eyebrow">كيف تعمل الخدمة</p>
+        <h2>من الرسالة إلى مكيف يبرد: أربع خطوات</h2>
+        <Steps steps={steps} />
+      </div>
+      <StockImage name="collage-repair" alt="فني تكييف يفحص لوحة الكهرباء في وحدة خارجية ويقيس ضغط الفريون (صور توضيحية)" class="stock--bare" sizes="(max-width: 860px) 90vw, 560px" />
+    </div>
+  </section>
+
+  <section class="section section--frost">
+    <div class="wrap media-split">
+      <StockImage name="collage-problems" alt="أجزاء المكيف التي يفحصها الفني: الفلتر والكويل والمكثف والتصريف (صور توضيحية)" class="stock--bare" sizes="(max-width: 860px) 90vw, 560px" />
+      <div>
+        <h2>قبل أن تتصل: افحص هذه الأشياء الأربعة</h2>
+        <p>بعض الأعطال بسيطة وتستطيع التأكد منها بنفسك في دقائق، وبعضها يحتاج فني تكييف بأدوات قياس. هذا ما يمكنك فحصه بأمان:</p>
+        <ul class="ticks">
+          <li><Icon name="check" /><span><strong>الريموت أو الثرموستات:</strong> الوضع على التبريد (رمز الثلج) ودرجة الحرارة أقل من حرارة الغرفة، والبطاريات تعمل.</span></li>
+          <li><Icon name="check" /><span><strong>القاطع الكهربائي:</strong> إذا طاح مرة أرجعه مرة واحدة فقط. إذا طاح مجددًا اتركه مطفأ واتصل بالفني.</span></li>
+          <li><Icon name="check" /><span><strong>الفلتر:</strong> افتح غطاء الوحدة الداخلية. فلتر رمادي مغطى بالغبار يضعف التبريد. الشركات المصنعة تنصح بتنظيفه كل أسبوعين تقريبًا، وأكثر في الأماكن المغبرة.</span></li>
+          <li><Icon name="check" /><span><strong>الوحدة الخارجية:</strong> هل المروحة تدور؟ إذا سمعت طنينًا والمروحة واقفة، فغالبًا العطل في المكثف (الكبستور) أو الكونتاكتور، وهذا عمل فني لأن المكثف يحتفظ بشحنة كهربائية خطرة.</span></li>
+        </ul>
+        <p>إذا شممت رائحة حرق، أطفئ المكيف من القاطع فورًا واتصل.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">المناطق</p>
+        <h2>فني تكييف في كل محافظات الكويت</h2>
+        <p>نرسل الفني إلى البيوت والشقق في المحافظات الست. اكتب اسم المنطقة والقطعة في رسالتك.</p>
+      </div>
+      <ul class="cards">
+        <li class="card"><span class="card__icon"><Icon name="pin" /></span><h3><Link to="/areas/capital/">محافظة العاصمة</Link></h3><p>الشويخ، كيفان، الشامية، الروضة، الدسمة، القادسية وغيرها.</p></li>
+        <li class="card"><span class="card__icon"><Icon name="pin" /></span><h3><Link to="/areas/hawalli/">محافظة حولي</Link></h3><p>السالمية، الجابرية، سلوى، الرميثية، مشرف، بيان وغيرها.</p></li>
+        <li class="card"><span class="card__icon"><Icon name="pin" /></span><h3><Link to="/areas/farwaniya/">محافظة الفروانية</Link></h3><p>الفروانية، خيطان، جليب الشيوخ، الأندلس، الفردوس، العارضية وغيرها.</p></li>
+        <li class="card"><span class="card__icon"><Icon name="pin" /></span><h3><Link to="/areas/ahmadi/">محافظة الأحمدي</Link></h3><p>الفحيحيل، المنقف، الفنطاس، الصباحية، الخيران، الوفرة وغيرها.</p></li>
+        <li class="card"><span class="card__icon"><Icon name="pin" /></span><h3><Link to="/areas/jahra/">محافظة الجهراء</Link></h3><p>الجهراء، سعد العبدالله، النسيم، العيون، القصر، الواحة وغيرها.</p></li>
+        <li class="card"><span class="card__icon"><Icon name="pin" /></span><h3><Link to="/areas/mubarak-al-kabeer/">محافظة مبارك الكبير</Link></h3><p>صباح السالم، القرين، العدان، المسيلة، أبو فطيرة، القصور وغيرها.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--frost">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">الأسعار</p>
+        <h2>كم تكلف خدمات التكييف في الكويت تقريبًا؟</h2>
+        <p>هذه نطاقات منشورة في السوق الكويتي لتعرف ما تتوقعه، وليست عرض سعر منا. السعر النهائي يعتمد على نوع المكيف والعطل ويُتفق عليه مباشرة مع الفني.</p>
+      </div>
+      <PriceTable caption="نطاقات أسعار منشورة في السوق (ديسمبر 2026)" basis="المصدر: جداول أسعار منشورة لدى مواقع صيانة مكيفات في الكويت، اطلعنا عليها في 8 ديسمبر 2026. الأسعار تتغير حسب الموسم والقطع."
+        rows={[
+          { item: 'زيارة وفحص', range: '5–10 د.ك', note: 'تختلف حسب الشركة' },
+          { item: 'غسيل مكيف سبليت (للوحدة)', range: '7–20 د.ك', note: 'حسب درجة الاتساخ ومكان الوحدة' },
+          { item: 'تعبئة فريون سبليت', range: '15–25 د.ك', note: 'بعد فحص التسريب' },
+          { item: 'ماطور بلاور مركزي', range: '15–60 د.ك', note: 'حسب الحجم والنوع' },
+          { item: 'تبديل كمبروسر مركزي', range: '40–350 د.ك', note: 'حسب السعة ونوع الكمبروسر' },
+        ]} />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <Faq faqs={faqs} heading="أسئلة شائعة عن فني التكييف" />
+      <EstimateForm heading="اطلب فني تكييف إلى بيتك" />
+    </div>
+  </section>
+
+  <CtaBand title="مكيفك متعطل الآن؟" text="الخط يعمل 24 ساعة. اتصل أو أرسل واتساب، واذكر نوع المكيف والمشكلة والمنطقة." />
+</Base>

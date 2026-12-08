@@ -1,0 +1,36 @@
+---
+// Base.astro — RTL Arabic layout: offer bar → header → main → footer → sticky bar.
+import '@fontsource/alexandria/arabic-700.css';
+import '@fontsource/alexandria/arabic-800.css';
+import '@fontsource/ibm-plex-sans-arabic/arabic-400.css';
+import '@fontsource/ibm-plex-sans-arabic/arabic-600.css';
+import '@fontsource/ibm-plex-sans-arabic/latin-400.css';
+import '@fontsource/ibm-plex-sans-arabic/latin-600.css';
+import '@fontsource/alexandria/latin-800.css';
+import '../styles/global.css';
+import SEOHead from '../components/SEOHead.astro';
+import OfferBar from '../components/OfferBar.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import StickyBar from '../components/StickyBar.astro';
+import { businessSchema, websiteSchema } from '../lib/schema';
+interface Props { title: string; description: string; schema?: Record<string, unknown>[]; noindex?: boolean; formOnPage?: boolean; ogImage?: string }
+const { title, description, schema = [], noindex = false, formOnPage = true, ogImage } = Astro.props;
+const all = [businessSchema(), websiteSchema(), ...schema];
+---
+<!doctype html>
+<html lang="ar-KW" dir="rtl">
+  <head>
+    <SEOHead title={title} description={description} schema={all} noindex={noindex} ogImage={ogImage} />
+  </head>
+  <body>
+    <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+    <OfferBar />
+    <Header />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer />
+    <StickyBar formOnPage={formOnPage} />
+  </body>
+</html>

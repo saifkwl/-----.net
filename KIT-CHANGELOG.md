@@ -7,6 +7,15 @@ Never copy `site.config.yaml` values or `state/` between sites (only add NEW con
 
 
 
+## v3-ar — 2026-12-08 (Arabic / RTL / Kuwait AC fork — فني-تكييف-الكويت.net)
+Fork of the NYC roofing kit v2.7 for Arabic AC-repair sites in Kuwait. Copy only to Arabic/Kuwait repos.
+- New `playbook/arabic-kuwait.md` (RTL/IDN, Arabic writing, Arabic claim patterns, Kuwait sources, 1-step form); `playbook/service-areas.md` rewritten for Kuwait governorates; override notes at the top of the other playbook files.
+- `keywords/areas.csv` = Kuwait gazetteer (118 areas + far places); `scripts/map_keywords.py` (Arabic normalisation, commercial-intent page plan); `scripts/make-images.py` (stock → edited photos, collages, OG with Arabic text).
+- `scripts/qa-check.mjs`: punycode domain, Unicode word count + Arabic shingles, Arabic claim/offer/banned/forbidden rules, Kuwait-place check, Arabic FAQ + keyword-H1 normalisation, license gate removed.
+- `scripts/mobile-check.mjs`: RTL left overflow, 1-step form flow, `phone-reversed` (bidi).
+- Components: RTL `Page.astro` layout, 1-step `EstimateForm`, `StockImage` with overlay chip, `PriceTable`, `Related`, `Updated`.
+- lessons-learned §F (F1–F10).
+
 ## v2.7 — 2026-12-07 (metalroofing.nyc mobile readability review)
 - lessons-learned C13.
 - `scripts/qa-check.mjs`: new warning `long-paragraph` (<p> over 70 words in main).

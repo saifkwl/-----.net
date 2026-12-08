@@ -1,0 +1,6 @@
+---
+// KeyFacts.astro — short answer box right under the H1 (AEO: first 40–60 words answer the main question).
+interface Props { answer: string }
+const { answer } = Astro.props;
+---
+<p class="quick-answer">{answer}</p>

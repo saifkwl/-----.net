@@ -1,0 +1,13 @@
+---
+// Breadcrumbs.astro — visible trail; pass the same items to breadcrumbSchema().
+import Link from './Link.astro';
+interface Props { items: { name: string; url: string }[] }
+const { items } = Astro.props;
+---
+<nav class="crumbs" aria-label="مسار التنقل">
+  <ol>
+    {items.map((it, i) => (
+      <li>{i < items.length - 1 ? <Link to={it.url}>{it.name}</Link> : <span aria-current="page">{it.name}</span>}</li>
+    ))}
+  </ol>
+</nav>

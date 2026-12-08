@@ -1,0 +1,13 @@
+---
+import Icon from './Icon.astro';
+import { waHref, telHref } from '../config/site';
+interface Props { text: string; label?: string; call?: boolean }
+const { text, label = 'اسأل على واتساب', call = false } = Astro.props;
+const wa = waHref(Astro.url.pathname);
+---
+<aside class="inline-cta">
+  <p>{text}</p>
+  {call && telHref ? <a class="btn btn--call" href={telHref}><Icon name="phone" /> {label}</a>
+    : wa ? <a class="btn btn--wa" href={wa} target="_blank" rel="noopener"><Icon name="wa" /> {label}</a>
+    : <a class="btn btn--wa" href="#estimate">{label}</a>}
+</aside>

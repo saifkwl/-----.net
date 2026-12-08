@@ -1,0 +1,13 @@
+---
+// OfferBar.astro — top strip with CONFIRMED facts only (offer_bar_items in config). No offers/discounts.
+import Icon from './Icon.astro';
+import { offerBarItems } from '../config/site';
+const icons = ['clock', 'home', 'snow', 'pin'] as const;
+---
+{offerBarItems.length > 0 && (
+  <div class="offer-bar" role="note">
+    <div class="wrap offer-bar__in">
+      {offerBarItems.map((t, i) => <span><Icon name={icons[i % icons.length]} />{t}</span>)}
+    </div>
+  </div>
+)}
