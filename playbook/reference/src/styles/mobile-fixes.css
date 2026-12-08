@@ -1,0 +1,62 @@
+/* mobile-fixes.css — LAYOUT rules that fixed real mobile bugs on the first live site (kit v2).
+   Copy into the site's global.css and rename classes to match your components. Colours, fonts and
+   shapes stay this site's own design (portfolio.md §5) — these rules are only about layout and size.
+   Each block names the bug it fixed. Check with `node scripts/mobile-check.mjs` (375 × 812). */
+
+/* 1. Footer was 423 px wide on a 375 px phone: plain `1fr` columns grow to their longest word/link.
+      Always use minmax(0, 1fr) in grids and let long links (email) wrap. */
+.footer-grid { display: grid; grid-template-columns: 1.4fr repeat(3, minmax(0, 1fr)); gap: 2rem; }
+@media (max-width: 860px) { .footer-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+@media (max-width: 480px) { .footer-grid { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; } }
+.site-footer a { overflow-wrap: anywhere; }
+.cta-band { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+@media (max-width: 800px) { .cta-band { grid-template-columns: minmax(0, 1fr); } .cta-band .btn { width: 100%; justify-content: center; } }
+
+/* 2. On mobile the hero photo pushed the CTA below the first screen. Order: H1 → quick answer →
+      CTA row → trust → photo, and cap the photo height. */
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero-copy { display: flex; flex-direction: column; }
+  .hero-copy .hero-cta { order: 1; }
+  .hero-copy .hero-trust { order: 2; }
+  .hero-copy .photo--hero { order: 3; }
+  .photo--hero img { aspect-ratio: 16 / 9; object-fit: cover; max-height: 220px; width: 100%; }
+}
+
+/* 3. Tap targets were 30–38 px (chips, footer links, contact links). Minimum 44 px. */
+.btn, .ef-chip span, .ef-next, .ef-back, .ef-submit, .faq summary { min-height: 44px; }
+.ef-chip span { display: inline-flex; align-items: center; }
+.contact-list a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 980px) { .site-footer li { margin: 0; } .site-footer li a { display: inline-block; padding: .6rem 0; } }
+
+/* 4. Sticky bar covered the last lines of the footer and the form's submit button. */
+.sticky-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; display: none; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.sticky-bar a { min-height: 60px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+@media (max-width: 980px) { .sticky-bar { display: grid; } body { padding-bottom: 64px; } }
+
+/* 5. "Next" on the estimate form opened step 2 off-screen; the sticky header then hid its top.
+      EstimateForm.astro scrolls the form into view; this keeps it below the sticky header. */
+.estimate-form { scroll-margin-top: 84px; }
+
+/* 6. Tables overflowed or squeezed prices into 3 lines. Wrap every table in .table-wrap, and for
+      price tables on phones stack rows as cards: <table class="data stack"> + data-label on each <td>. */
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+@media (max-width: 600px) {
+  .data th, .data td { padding: .6rem .65rem; }
+  .data td.num { white-space: normal; }
+  .data.stack thead { display: none; }
+  .data.stack tr { display: block; border-bottom: 1px solid currentColor; padding: .4rem 0; }
+  .data.stack td { display: block; border: 0; padding: .2rem 0; }
+  .data.stack td::before { content: attr(data-label); display: block; font-size: .78rem; font-weight: 700; opacity: .7; }
+}
+
+/* 7. Desktop nav wrapped to two lines at 1024–1280 px. Max ~6 links; switch to the menu button
+      below the width where they fit (measure it, the first site needed 1180 px). Keep a Call link
+      (icon-only is fine) visible next to the menu button on tablets/phones. */
+@media (max-width: 1180px) { .nav { display: none; } .menu { display: block; } }
+
+/* 8. Decorative connectors/arcs overflowed on phones. Hide decoration, never content. */
+@media (max-width: 760px) { .steps li::after, .cta-band::after { display: none; } }
+
+/* 9. Very long mobile pages: trim vertical spacing on phones (saved ~1,000 px on the home page). */
+@media (max-width: 600px) { .section { padding-block: 2.5rem; } h2 { margin-top: 2rem; } }

@@ -1,0 +1,16 @@
+---
+// Photo.astro — REAL owner job photo (src/assets/real). Kit v2 rules: caption starts "Real job photo."; never name a
+// location unless the owner gave it; the photo must show the material/roof type the page is about
+// (check state/image-catalog.md — on the first site a tile page showed an asphalt roof). No matching photo → no photo.
+import { Image } from 'astro:assets';
+interface Props { name: string; alt: string; caption?: string; eager?: boolean; widths?: number[]; class?: string; sizes?: string }
+const { name, alt, caption, eager = false, class: cls = '', sizes = '(max-width: 700px) 100vw, 600px' } = Astro.props;
+const all = import.meta.glob<{ default: ImageMetadata }>('../assets/real/*.jpg', { eager: true });
+const src = all[`../assets/real/${name}.jpg`]?.default;
+if (!src) throw new Error(`Photo not found: ${name}`);
+---
+<figure class={`photo ${cls}`.trim()}>
+  <Image src={src} alt={alt} widths={[400, 700, 1000]} sizes={sizes} format="webp" quality={60}
+    loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} />
+  {caption && <figcaption><b>Real job photo.</b> {caption}</figcaption>}
+</figure>

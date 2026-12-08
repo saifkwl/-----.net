@@ -1,0 +1,116 @@
+# site.config.yaml — the ONLY file that changes from site to site (Kuwait Arabic kit v3-ar, 2026-12-08).
+# Claude never invents business facts. Empty value "" = unknown → Claude writes nothing about it (or
+# [OWNER TO CONFIRM] where a value is required) and lists it as a blocker in state/STATUS.md.
+# Owner notes go in "# comments" — never put `: "` inside a plain YAML value (lesson D11).
+
+site:
+  domain: "فني-تكييف-الكويت.net"                 # Unicode form, shown to people (logo, footer, WhatsApp "Sent from")
+  domain_ascii: "xn-----dtdkc7kcpdjp6ardag.net"   # punycode of the same domain — used in canonical, sitemap, robots, og:url (decision D-02)
+  site_name: "فني تكييف الكويت"                   # brand = domain words (kit pattern; owner can change it)
+  core_topic: "تصليح مكيفات وفني تكييف في الكويت — زيارة منزلية على مدار 24 ساعة، كل أعطال المكيفات"
+  language: "ar-KW"                 # <html lang="ar-KW" dir="rtl">
+  direction: "rtl"
+  country: "KW"
+  currency: "KWD"                   # prices in Kuwaiti dinar (د.ك)
+  launch_mode: "preview"            # preview = whole site noindex | live = indexable (switch only when the owner says launch)
+  trailing_slash: "always"          # do not change
+
+business:                           # NEVER invent anything here
+  display_name: "فني تكييف الكويت"  # name used in schema + footer
+  phone: "+96598082881"             # owner 2026-12-08: 9808 2881 (Kuwait) — call + WhatsApp
+  whatsapp: "+96598082881"          # number used by the WhatsApp form and buttons
+  email: ""                         # not given → no email on the site
+  show_street_address: false        # service-area business, home visits (no street address on the site)
+  street_address: ""
+  hours: "24/7"                     # owner 2026-12-08: "24 hour service". Hours are NOT an arrival-time promise
+  service_areas:                    # owner 2026-12-08: all of Kuwait — the 6 governorates
+    - محافظة العاصمة
+    - محافظة حولي
+    - محافظة الفروانية
+    - محافظة الأحمدي
+    - محافظة الجهراء
+    - محافظة مبارك الكبير
+  licenses: {}                      # Kuwait commercial licence (MOCI) number — not given. Never claim "licensed".
+  display_license_numbers: false
+  partner_teams: false              # unknown — never write "only our own technicians" either way
+  trust_statement: ""               # not given → no trust line (no "licensed & insured")
+  years_in_business: ""             # not given → never mention years
+  warranty_terms: ""                # not given → never mention a warranty
+  technician_nationality: ""        # asked 2026-12-08 (Pakistani / Indian keywords) — no answer yet → those keywords deferred
+  brands_serviced: ""               # not given → never "authorised agent"; brand keywords deferred
+  reviews: []                       # real reviews with permission only
+  real_photos: false                # uploaded photos are stock previews, not the owner's jobs (decision D-05)
+  forbidden_terms:                  # never on the site: claiming to be a brand's agent / service centre
+    - "الوكيل المعتمد"
+    - "مركز الصيانة المعتمد"
+    - "وكيل كولكس"
+    - "وكيل الغانم"
+
+scope:
+  scope_mode: "independent"         # stand-alone site; no links to sister sites, no copied text (portfolio.md §4)
+  services:                         # owner 2026-12-08: "ac k sab issues fix krty hain", "tecnician k sb kam", home visit, 24 hours
+    - تصليح مكيفات (كل الأعطال)
+    - فني تكييف 24 ساعة بزيارة منزلية
+    - تصليح وصيانة التكييف المركزي (سنترال، دكت، كونسيلد، ثرموستات)
+    - تصليح مكيف سبليت
+    - تصليح مكيف شباك
+    - تصليح وحدات التكييف (باكج)
+    - تصليح مكيف صحراوي
+    - صيانة دورية للمكيفات
+    - غسيل وتنظيف المكيفات
+    - تعبئة فريون وكشف التسريب
+    - تصليح وتبديل الكمبروسر والكباستر والمراوح واللوحة
+    - تركيب وفك ونقل المكيفات
+  services_not_offered:             # keywords for these are excluded (not AC, or not confirmed)
+    - washing machine repair
+    - fridge and freezer repair
+    - car AC repair
+    - home electrician
+    - selling AC units or spare parts as a shop
+  # asked 2026-12-08: washing machine + fridge repair — no answer yet; move to services if the owner says yes
+
+process_claims:                     # "yes" = owner confirmed → may appear on the site. "" or "no" = never write it.
+  home_visit: "yes"                 # owner 2026-12-08 — the technician comes to your home
+  open_24_hours: "yes"              # owner 2026-12-08 — 24-hour service (open, NOT an arrival-time promise)
+  all_ac_types: "yes"               # owner 2026-12-08 — all AC issues, all technician work
+  free_diagnosis: ""                # free check-up / inspection visit — asked 2026-12-08, no answer
+  visit_fee: ""                     # visit charge amount — not given (never print a price for our visit)
+  same_day_service: ""              # same-day visit — asked, no answer
+  repair_warranty: ""               # warranty on repair / parts — asked, no answer
+  original_parts: ""                # original spare parts — asked, no answer
+  price_before_work: ""             # we tell you the price before starting
+  cleanup_included: ""              # we clean up after the job
+  maintenance_contracts: ""         # annual maintenance contracts
+  no_pressure: ""                   # no pressure / honest advice
+
+offer_bar_items:                    # only confirmed facts, in this order
+  - "خدمة 24 ساعة"
+  - "زيارة منزلية"
+  - "كل أنواع المكيفات"
+  - "جميع مناطق الكويت"
+
+lead_capture:
+  method: "whatsapp"                # 1-step WhatsApp form (owner 2026-12-08: short form, 1 step)
+  formspree_id: ""
+  privacy_note: true
+  response_time: ""                 # ONLY if the owner confirms — else no speed promise anywhere
+  whatsapp_greeting: "السلام عليكم، أحتاج فني تكييف"   # first words of the prefilled WhatsApp message (domain + page added automatically)
+
+offers: {}                          # owner gave no offers (no free inspection, no discount) — never invent one
+
+pricing:
+  show_price_ranges: true           # researched Kuwait market ranges in KWD with date + basis, never our quote
+  price_positioning: "market"
+
+design:
+  direction: "Gulf Frost — cool ice-blue + deep navy, sand accent, airflow lines"   # see state/design-system.md
+  logo: "text-mark"
+
+images:
+  mode: "stock-edited"              # owner uploaded 21 Adobe Stock preview images (240 px tall). Used edited + collaged
+                                    # as illustrations, never captioned as our jobs. LICENSE them before launch (blocker).
+
+build:
+  stack: "astro-static"
+  pages_per_session: 10
+  launch_minimum_pages: 30          # owner 2026-12-08: plan every page that has merit; launch with ~30, then add batches

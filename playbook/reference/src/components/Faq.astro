@@ -1,0 +1,16 @@
+---
+// Faq.astro — visible FAQ; pass the SAME array to faqSchema() so schema matches visible text.
+interface Props { faqs: { q: string; a: string }[]; heading?: string }
+const { faqs, heading = 'Frequently asked questions' } = Astro.props;
+---
+<section class="faq-wrap" aria-labelledby="faq-h">
+  <h2 id="faq-h">{heading}</h2>
+  <div class="faq">
+    {faqs.map((f) => (
+      <details>
+        <summary>{f.q}</summary>
+        <div class="answer"><p>{f.a}</p></div>
+      </details>
+    ))}
+  </div>
+</section>

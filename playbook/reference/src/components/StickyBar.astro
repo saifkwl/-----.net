@@ -1,0 +1,17 @@
+---
+// StickyBar.astro — fixed bottom bar on mobile (≤ 980 px): WhatsApp · Call · Free estimate.
+// "Free estimate" jumps to the form on the same page (#estimate) — every content page has one (kit v2);
+// only pages without a form send the visitor to /free-estimate/.
+// Emergency sites: put Call first and style it as the primary button.
+import Icon from './Icon.astro';
+import { telHref, waHref } from '../config/site';
+interface Props { formOnPage?: boolean; callFirst?: boolean }
+const { formOnPage = true, callFirst = false } = Astro.props;
+const wa = waHref(Astro.url.pathname);
+---
+<nav class={`sticky-bar${callFirst ? ' sticky-bar--call' : ''}`} aria-label="Quick contact">
+  {callFirst && telHref && <a class="call" href={telHref}><Icon name="phone" />Call</a>}
+  {wa && <a class="wa" href={wa} target="_blank" rel="noopener"><Icon name="wa" />WhatsApp</a>}
+  {!callFirst && telHref && <a href={telHref}><Icon name="phone" />Call</a>}
+  <a class="est" href={formOnPage ? '#estimate' : '/free-estimate/'}><Icon name="clipboard" />Free estimate</a>
+</nav>

@@ -1,0 +1,12 @@
+---
+import Icon from './Icon.astro';
+import { waHref } from '../config/site';
+interface Props { text: string; label?: string }
+const { text, label = 'Ask on WhatsApp' } = Astro.props;
+const wa = waHref(Astro.url.pathname);
+---
+<aside class="inline-cta">
+  <p>{text}</p>
+  {wa ? <a class="btn btn--wa" href={wa} target="_blank" rel="noopener"><Icon name="wa" /> {label}</a>
+      : <a class="btn btn--wa" href="/free-estimate/">{label}</a>}
+</aside>

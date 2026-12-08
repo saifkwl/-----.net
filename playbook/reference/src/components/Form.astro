@@ -1,0 +1,11 @@
+---
+// Form.astro — wraps the tested EstimateForm with THIS site's service chips (kit v2).
+// Use it near the end of EVERY content page (home, hubs, money pages, guides, cost, areas, FAQ) — QA `no-form`.
+// Chips: 4–6 short labels for services in scope.services (never a service from scope.services_not_offered).
+// `preselect` = the chip that matches the page (e.g. the leak page preselects "Leak or repair").
+import EstimateForm from './EstimateForm.astro';
+interface Props { id?: string; heading?: string; preselect?: string }
+const { id = 'estimate', heading = 'Get your free estimate', preselect } = Astro.props;
+const services = ['Roof repair', 'Roof replacement', 'Leak', 'Inspection', 'Other roofing work']; // EDIT per site
+---
+<EstimateForm services={services} id={id} heading={heading} preselect={preselect} />

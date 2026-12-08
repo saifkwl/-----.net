@@ -1,0 +1,91 @@
+---
+// EstimateForm.astro — 2-step WhatsApp estimate form (logic tested; style it with the site's design system).
+// Props: services = this site's services (labels). Areas come from site.config.yaml.
+import { site, business, offers, leadCapture, whatsappDigits } from '../config/site';
+interface Props { services: string[]; id?: string; heading?: string; preselect?: string }
+const { services, id = 'estimate', heading = 'Get your free estimate', preselect } = Astro.props;
+const areas = [...(business.service_areas || []), 'Other'];
+const propertyTypes = ['House', 'Brownstone / rowhouse', 'Co-op / condo', 'Multi-family'];
+const urgency = ['Emergency', 'This week', 'This month', 'Just pricing'];
+const chips: [string, string, string[]][] = [
+  ['service', 'What do you need?', services], ['property', 'Property type', propertyTypes],
+  ['urgency', 'How soon?', urgency],
+];
+---
+<form class="estimate-form" id={id} data-wa={whatsappDigits} data-domain={site.domain} data-offer={offers.first_client_discount || ''} novalidate>
+  <h2 class="ef-heading">{heading}</h2>
+  <ul class="ef-offers">
+    {offers.free_estimate && <li>Free written estimate</li>}
+    {offers.free_inspection && <li>Free roof inspection</li>}
+    {offers.first_client_discount && <li>{offers.first_client_discount}</li>}
+  </ul>
+  <p class="ef-progress" aria-live="polite">Step 1 of 2</p>
+
+  <fieldset class="ef-step" data-step="1">
+    {chips.map(([name, legend, opts]) => (
+      <fieldset class="ef-group">
+        <legend>{legend}</legend>
+        {opts.map((o) => (
+          <label class="ef-chip"><input type="radio" name={name} value={o} required checked={name === 'service' && o === preselect} /> <span>{o}</span></label>
+        ))}
+      </fieldset>
+    ))}
+    <label class="ef-select">Where is the property?
+      <select name="area" required>
+        <option value="">Choose an area</option>
+        {areas.map((a) => <option value={a}>{a}</option>)}
+      </select>
+    </label>
+    <button type="button" class="ef-next">Next</button>
+  </fieldset>
+
+  <fieldset class="ef-step" data-step="2" hidden>
+    <label>Your name <input name="name" autocomplete="name" required /></label>
+    <label>Phone <input name="phone" type="tel" autocomplete="tel" inputmode="tel" required /></label>
+    <label>ZIP code (optional) <input name="zip" inputmode="numeric" maxlength="5" /></label>
+    <label>Anything we should know? (optional) <textarea name="details" rows="3"></textarea></label>
+    <button type="button" class="ef-back">Back</button>
+    <button type="submit" class="ef-submit">Get My Free Estimate on WhatsApp</button>
+    <p class="ef-micro">Takes 30 seconds · {leadCapture?.response_time || 'We reply on WhatsApp'}</p>
+    {offers.offer_fine_print && <p class="ef-fine">{offers.offer_fine_print}</p>}
+    {leadCapture?.privacy_note && <p class="ef-fine">Your details are only used for your estimate. <a href="/privacy-policy/">Privacy policy</a></p>}
+  </fieldset>
+
+  <p class="ef-error" role="alert" hidden></p>
+  <div class="ef-preview" hidden><p>WhatsApp number not configured yet — message preview:</p><pre></pre></div>
+</form>
+
+<script>
+  import { buildMessage } from '../lib/estimate-message';
+  for (const form of document.querySelectorAll<HTMLFormElement>('form.estimate-form')) {
+    const steps = form.querySelectorAll<HTMLElement>('.ef-step');
+    const progress = form.querySelector('.ef-progress')!;
+    const err = form.querySelector<HTMLElement>('.ef-error')!;
+    const show = (n: number) => {
+      steps.forEach((s) => (s.hidden = s.dataset.step !== String(n)));
+      progress.textContent = `Step ${n} of 2`;
+      const top = form.getBoundingClientRect().top;
+      if (top < 0 || top > window.innerHeight * 0.5) form.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (n === 2) form.querySelector<HTMLInputElement>('input[name="name"]')?.focus({ preventScroll: true });
+    };
+    const fail = (msg: string) => { err.textContent = msg; err.hidden = false; };
+    form.querySelector('.ef-next')!.addEventListener('click', () => {
+      const missing = ['service', 'property', 'urgency'].filter((n) => !form.querySelector(`input[name="${n}"]:checked`));
+      const area = form.querySelector<HTMLSelectElement>('select[name="area"]');
+      if (missing.length || !area?.value) return fail('Please choose an option in each group and pick an area.');
+      err.hidden = true; show(2);
+    });
+    form.querySelector('.ef-back')!.addEventListener('click', () => show(1));
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const d = Object.fromEntries(new FormData(form)) as Record<string, string>;
+      if (!d.name?.trim()) return fail('Please enter your name.');
+      if ((d.phone || '').replace(/\D/g, '').length < 10) return fail('Please enter a valid phone number.');
+      err.hidden = true;
+      const text = buildMessage(d, form.dataset.domain || '', location.pathname, form.dataset.offer || '');
+      const wa = form.dataset.wa;
+      if (!wa) { const p = form.querySelector<HTMLElement>('.ef-preview')!; p.hidden = false; p.querySelector('pre')!.textContent = text; return; }
+      window.open(`https://wa.me/${wa}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+    });
+  }
+</script>

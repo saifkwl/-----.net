@@ -1,0 +1,8 @@
+---
+// TrustLine.astro — trust statement + every configured license number. Put in the footer of every page.
+import { business, licenseLines } from '../config/site';
+---
+<div class="trust-line">
+  {business.trust_statement && <p>{business.trust_statement}</p>}
+  {licenseLines.length > 0 && <p class="licenses">{licenseLines.join(' · ')}</p>}
+</div>

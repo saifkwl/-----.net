@@ -1,0 +1,27 @@
+---
+// CtaBand.astro — final CTA at the end of every page (kit v2).
+// `title` and `text` are REQUIRED: no default claim text. On the first site a default
+// ("We inspect your roof for free…") leaked onto pages where that offer was not confirmed.
+// Write both per page from config offers only (playbook/conversion.md §1).
+import Icon from './Icon.astro';
+import { telHref, phoneDisplay, waHref, offers } from '../config/site';
+interface Props { title: string; text: string; formOnPage?: boolean }
+const { title, text, formOnPage = true } = Astro.props;
+const wa = waHref(Astro.url.pathname);
+---
+<section class="section" aria-label="Get started">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>{title}</h2>
+        <p>{text}</p>
+        {!formOnPage && offers.first_client_discount && <p class="small">{offers.first_client_discount}. {offers.offer_fine_print}</p>}
+      </div>
+      <div class="btn-row">
+        {wa && <a class="btn btn--wa" href={wa} target="_blank" rel="noopener"><Icon name="wa" /> WhatsApp us</a>}
+        {telHref && <a class="btn btn--call" href={telHref}><Icon name="phone" /> {phoneDisplay}</a>}
+        <a class="btn btn--call" href={formOnPage ? '#estimate' : '/free-estimate/'}>Free estimate form</a>
+      </div>
+    </div>
+  </div>
+</section>

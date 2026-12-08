@@ -1,0 +1,13 @@
+---
+// HeroCta.astro — WhatsApp + Call buttons directly under the H1 / quick answer on EVERY page (kit v2, QA `no-hero-cta`
+// + mobile-check `cta-below-fold`). On mobile it must sit ABOVE any hero photo. callFirst for urgent pages (leak, emergency).
+import Icon from './Icon.astro';
+import { telHref, phoneDisplay, waHref } from '../config/site';
+interface Props { callFirst?: boolean }
+const { callFirst = false } = Astro.props;
+const wa = waHref(Astro.url.pathname);
+---
+<div class={`btn-row hero-cta${callFirst ? ' hero-cta--call' : ''}`}>
+  {wa && <a class="btn btn--wa" href={wa} target="_blank" rel="noopener"><Icon name="wa" /> Book on WhatsApp</a>}
+  {telHref && <a class="btn btn--call" href={telHref}><Icon name="phone" /> Call {phoneDisplay}</a>}
+</div>
