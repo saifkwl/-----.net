@@ -1,0 +1,3 @@
+# Review batch 3B (2026-12-08): split cleaning, compressor, duct, tripping, prices, cleaning price
+MUST (fixed): dead "see our FAQ" reference; unsourced capacitor-heat / power-cut claims removed; "أغلب" → "كثيرًا"; duct method worded as EPA guidance; outdoor-unit inclusion no longer implied.
+SHOULD (fixed): ac-cleaning vs split cannibalisation (heading, hero image, FAQ changed); low-pressure water; pump-down note; dated market prices; DOE 5–15% tied to filter only; NADCA "clean" wording + energy.gov filter source; unbuilt central-prices link removed; duct answer wording; duct alt; Arabic fixes; breaker cause sourced/softened.

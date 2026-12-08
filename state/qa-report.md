@@ -1,6 +1,6 @@
 # QA report — xn-----dtdkc7kcpdjp6ardag.net
 
-Generated: 2026-12-08 11:03 UTC · launch_mode: **preview** · pages in dist: 37 · indexable: 0 · in sitemap: 36
+Generated: 2026-12-08 11:06 UTC · launch_mode: **preview** · pages in dist: 37 · indexable: 0 · in sitemap: 36
 
 **Result: 0 error(s), 12 warning(s)** — no blocking errors.
 
@@ -17,10 +17,10 @@ _None._
 ## Warnings
 | Check | Page | Detail |
 |---|---|---|
-| thin-money-page | /services/split-ac-cleaning/ | 837 words (aim 900+) |
-| thin-money-page | /services/ac-compressor-repair/ | 857 words (aim 900+) |
-| thin-money-page | /services/duct-cleaning/ | 850 words (aim 900+) |
-| thin-money-page | /prices/ac-cleaning-price/ | 785 words (aim 900+) |
+| thin-money-page | /services/split-ac-cleaning/ | 860 words (aim 900+) |
+| thin-money-page | /services/ac-compressor-repair/ | 835 words (aim 900+) |
+| thin-money-page | /services/duct-cleaning/ | 866 words (aim 900+) |
+| thin-money-page | /prices/ac-cleaning-price/ | 796 words (aim 900+) |
 | thin-money-page | /areas/capital/ | 865 words (aim 900+) |
 | thin-money-page | /areas/hawalli/ | 797 words (aim 900+) |
 | thin-money-page | /areas/farwaniya/ | 736 words (aim 900+) |
@@ -40,7 +40,7 @@ _None._
 | /problems/ac-water-leak/ | 5 / 5 | 1 | 77% |
 | /services/duct-cleaning/ | 5 / 5 | 2 | 80% |
 | /services/window-ac-repair/ | 5 / 5 | 2 | 74% |
-| /services/ac-compressor-repair/ | 6 / 6 | 2 | 79% |
+| /services/ac-compressor-repair/ | 6 / 6 | 2 | 78% |
 | /services/package-unit-repair/ | 6 / 6 | 2 | 76% |
 | /services/fridge-repair/ | 8 / 8 | 2 | 78% |
 | /services/washing-machine-repair/ | 8 / 8 | 2 | 77% |

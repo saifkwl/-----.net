@@ -4,3 +4,4 @@
 - Repeated trips after reset/cleaning → bigger problem, technician; capacitors hold charge (same sources, T8).
 - Unit stops by itself: frozen coil from dirty filter/low gas (T9), high-pressure protection in heat, thermostat/timer/sleep mode settings, blocked outdoor airflow.
 - Kuwait heat: Mitribah 53.9 °C (WMO) → noon trips common context (areas-jahra.md).
+- Wrong-sized or faulty breaker as a cause: hvac.com and HomeServe list breaker/circuit problems (same URLs above).
