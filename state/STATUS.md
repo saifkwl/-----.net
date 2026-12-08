@@ -15,7 +15,13 @@
 (owner: keep if no SEO harm) but build NO more appliance pages until all AC pages in the registry are built.
 
 ## Next up (do in this order)
-1. **Launched 2026-12-08.** Cloudflare done (build Astro/dist, NODE_VERSION, www→root 301, SSL strict, Web Analytics, managed robots.txt off). Owner: add Domain property in Google Search Console + submit `https://xn-----dtdkc7kcpdjp6ardag.net/sitemap-index.xml`; Bing import; request indexing for home + top 5 money pages. Competitor study: `state/research/competitor-same-name-com.md` (topic gaps for later batches).
+1. **Launched 2026-12-08.** Cloudflare done (build Astro/dist, NODE_VERSION 22.23.5, www→root 301, http→https, SSL Full strict,
+   TLS 1.2, Rocket Loader off, Crawler Hints on, Web Analytics on, AI bots allowed, managed robots.txt off).
+   Search Console: URL-prefix property verified with HTML file `public/googlebc5e9d34dce07042.html` (never delete it);
+   sitemap `sitemap-index.xml` submitted 2026-12-08. URL-inspection "Request indexing" quota was used up by another site →
+   owner may request home + /services/ac-repair/, /services/central-ac-repair/, /services/ac-technician-24-hours/,
+   /areas/, /services/ac-cleaning/ on a later day. Bing Webmaster: import from Search Console (not done yet).
+   Competitor study: `state/research/competitor-same-name-com.md` (topic gaps for later batches).
 2. **Batch 4 part 2 (AC authority)** — research note first, then page, ≥ 900 words, link backfill:
    `/guides/` hub (build first, guides need it), `/guides/ac-tonnage-guide/`, `/guides/repair-or-replace-ac/`,
    `/guides/ac-electricity-saving/` (find a PRIMARY energy.gov / Kuwait MEW source; 78 °F figure is disputed — do not use it unsourced),
@@ -40,6 +46,7 @@ stock images: commercially licensed, no comment needed.
 ## Session log
 | Date | What | Branch / commit |
 |---|---|---|
+| 2026-12-08 | Search Console verified (HTML file, QA skips google*.html), sitemap submitted; handoff updated. Next chat: batch 4 part 2. | claude/eager-darwin-2v7vze |
 | 2026-12-08 | LAUNCH: launch_mode live, QA 0 errors (41 indexable pages in sitemap); Cloudflare setup finished via Chrome agent; competitor .com sitemap studied. | claude/eager-darwin-2v7vze |
 | 2026-12-08 | Cloudflare Chrome prompt (prompts/04). Batch 4 part 1: inverter, capacitor, fan motor (3 real clips), leak detection, error codes + link backfill; independent review. | claude/eager-darwin-2v7vze |
 | 2026-12-08 | Batch 3 rest: split AC cleaning, compressor, duct cleaning, AC tripping, /prices/, cleaning price; review 3B fixes; ac-cleaning de-duplicated vs split page. Launch set complete (36 pages). | claude/eager-darwin-2v7vze |
