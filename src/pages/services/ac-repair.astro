@@ -1,5 +1,6 @@
 ---
 import Page from '../../layouts/Page.astro';
+import RealWork from '../../components/RealWork.astro';
 import Link from '../../components/Link.astro';
 import Steps from '../../components/Steps.astro';
 import PriceTable from '../../components/PriceTable.astro';
@@ -57,6 +58,12 @@ const steps = [
   <p>التخمين يضيع وقتك ومالك. التشخيص الصحيح يتبع ترتيبًا ثابتًا يبدأ بالأسهل والأرخص:</p>
   <Steps steps={steps} />
   <p>يستخدم الفني ساعات قياس ضغط الفريون وجهاز قياس الكهرباء (الملتيميتر أو الكلامب ميتر)، لأن كثيرًا من الأعطال لا تُرى بالعين. المكثف التالف قد يبدو سليمًا من الخارج، والتسريب الصغير لا يظهر إلا في قراءة الضغط.</p>
+
+  <div class="media-split">
+    <RealWork name="ac-outdoor-unit-fan-motor" class="real--inline" title="فك ماطور المروحة من وحدة سبليت خارجية" alt="داخل الوحدة الخارجية لمكيف سبليت تظهر المروحة والماطور ومواسير النحاس أثناء التصليح" />
+    <RealWork name="ac-outdoor-fan-motor-running" video class="real--inline" title="تجربة الماطور الجديد بعد التبديل" alt="مروحة الوحدة الخارجية لمكيف تدور بعد تركيب ماطور جديد" />
+  </div>
+  <p>بعد التشخيص يخبرك الفني بالسعر قبل البدء، ويستخدم قطع غيار أصلية، وعلى عمل التصليح ضمان 14 يومًا (ضمان القطع الجديدة حسب الشركة المصنعة).</p>
 
   <InlineCta text="لا تعرف من أين تبدأ؟ صوّر الوحدة ورمز الخطأ وأرسلها لنا." />
 

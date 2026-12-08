@@ -1,5 +1,6 @@
 ---
 import Page from '../../layouts/Page.astro';
+import RealWork from '../../components/RealWork.astro';
 import Link from '../../components/Link.astro';
 import InlineCta from '../../components/InlineCta.astro';
 import PriceTable from '../../components/PriceTable.astro';
@@ -43,6 +44,8 @@ const steps = [
 
   <h2>الطريقة الصحيحة لتعبئة الفريون</h2>
   <Steps steps={steps} />
+
+  <RealWork name="ac-gas-pressure-check" video class="real--inline" title="فحص ضغط الفريون بساعات القياس قبل التعبئة" alt="فني من فريقنا يوصل ساعات قياس ضغط الفريون بوحدة تكييف وبجانبه أسطوانة الغاز" />
 
   <InlineCta text="صوّر ملصق المكيف الجانبي (يذكر نوع الغاز) وأرسله لنا قبل الزيارة." />
 

@@ -1,0 +1,23 @@
+---
+// RealWork.astro — the owner's REAL job clips/photos (src/assets/real + src/assets/videos, sister-brand watermark cropped).
+// Poster is a lazy <img>; the video file loads only when the visitor presses play (preload="none").
+import { Image, getImage } from 'astro:assets';
+interface Props { name: string; title: string; alt: string; video?: boolean; class?: string }
+const { name, title, alt, video = false, class: cls = '' } = Astro.props;
+const posters = import.meta.glob<{ default: ImageMetadata }>('../assets/real/*.jpg', { eager: true });
+const clips = import.meta.glob<string>('../assets/videos/*.mp4', { query: '?url', import: 'default', eager: true });
+const poster = posters[`../assets/real/${name}.jpg`]?.default;
+if (!poster) throw new Error(`Real photo not found: ${name}`);
+const clip = video ? clips[`../assets/videos/${name}.mp4`] : undefined;
+const posterUrl = clip ? (await getImage({ src: poster, width: 480, format: 'webp', quality: 65 })).src : '';
+---
+<figure class={`real ${cls}`.trim()}>
+  {clip ? (
+    <video controls preload="none" playsinline muted poster={posterUrl} width={poster.width} height={poster.height} aria-label={alt}>
+      <source src={clip} type="video/mp4" />
+    </video>
+  ) : (
+    <Image src={poster} alt={alt} widths={[360, 600]} sizes="(max-width: 700px) 90vw, 360px" format="webp" quality={65} loading="lazy" />
+  )}
+  <figcaption><b>من أعمالنا الفعلية:</b> {title}</figcaption>
+</figure>

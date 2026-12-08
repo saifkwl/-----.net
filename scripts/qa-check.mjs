@@ -152,7 +152,7 @@ const OFFER_RE = /(مجاني|مجانا|مجانًا|مجانية|خصم|عرض
 const RESPONSE_TIME = String(cfg?.lead_capture?.response_time || '').trim();
 const RESPONSE_RE_EN = /\b(we|our (crew|team|roofers?)|a roofer) (will )?(arrive|respond|reply|be there|be on site|call (you )?back)\b[^.]{0,30}\b(within|in under|in) \d+\s*(min|minutes|hours?|hrs?)\b|\bwithin \d+\s*(min|minutes|hours?)\b/i;
 const RESPONSE_RE = /(نرد خلال|يرد خلال|نتصل بك خلال|نصلك خلال|يصلك الفني خلال)\s*\d*/;
-const NOT_OFFERED_AR = /(?<!لا )(نصلح|نقدم|نوفر|نبيع|نصلّح)[^.،]{0,40}(غسال|ثلاج|فريزر|مكيفات السيارات|تكييف السيارات|كهرباء المنازل)/;
+const NOT_OFFERED_AR = /(?<!لا )(نصلح|نقدم|نوفر|نبيع|نصلّح)[^.،]{0,40}(مكيفات السيارات|تكييف السيارات|كهرباء المنازل)/;
 const NOT_OFFERED = (Array.isArray(cfg?.scope?.services_not_offered) ? cfg.scope.services_not_offered : []).filter(Boolean);
 const hasKuwaitPlace = (t) => { const n = normAr(t); return n.includes('الكويت') || KW_PLACES.some((pl) => n.includes(pl)); };
 
