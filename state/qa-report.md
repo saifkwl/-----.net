@@ -1,10 +1,9 @@
 # QA report — xn-----dtdkc7kcpdjp6ardag.net
 
-Generated: 2026-12-08 11:17 UTC · launch_mode: **preview** · pages in dist: 42 · indexable: 0 · in sitemap: 41
+Generated: 2026-12-08 11:30 UTC · launch_mode: **live** · pages in dist: 42 · indexable: 41 · in sitemap: 41
 
 **Result: 0 error(s), 17 warning(s)** — no blocking errors.
 
-> PREVIEW MODE: pages are expected to be noindex. Switch `site.launch_mode` to `live` only at launch (Phase 4).
 
 Errors by check: —
 Warnings by check: long-paragraph: 1 · thin-money-page: 16

@@ -1,6 +1,6 @@
 # STATUS — فني-تكييف-الكويت.net (punycode xn-----dtdkc7kcpdjp6ardag.net)
 
-**Phase:** 3 — page batches. `launch_mode: preview` (noindex).
+**Phase:** 3 — page batches. **LIVE since 2026-12-08** (`launch_mode: live`).
 **Branch:** `claude/eager-darwin-2v7vze`. Last QA: 0 errors, 18 warnings (word-count aims) · mobile 0/0 (41 pages). Launch set complete + batch 4 part 1.
 
 ## Progress
@@ -15,8 +15,7 @@
 (owner: keep if no SEO harm) but build NO more appliance pages until all AC pages in the registry are built.
 
 ## Next up (do in this order)
-1. **Cloudflare:** owner runs `prompts/04-cloudflare-chrome.md` in Claude-in-Chrome (domain already added). When the owner says
-   "launch": set `launch_mode: live`, run QA, follow `playbook/release-checklist.md`, then sitemap → Search Console.
+1. **Launched 2026-12-08.** Cloudflare done (build Astro/dist, NODE_VERSION, www→root 301, SSL strict, Web Analytics, managed robots.txt off). Owner: add Domain property in Google Search Console + submit `https://xn-----dtdkc7kcpdjp6ardag.net/sitemap-index.xml`; Bing import; request indexing for home + top 5 money pages. Competitor study: `state/research/competitor-same-name-com.md` (topic gaps for later batches).
 2. **Batch 4 part 2 (AC authority)** — research note first, then page, ≥ 900 words, link backfill:
    `/guides/` hub (build first, guides need it), `/guides/ac-tonnage-guide/`, `/guides/repair-or-replace-ac/`,
    `/guides/ac-electricity-saving/` (find a PRIMARY energy.gov / Kuwait MEW source; 78 °F figure is disputed — do not use it unsourced),
@@ -41,6 +40,7 @@ stock images: commercially licensed, no comment needed.
 ## Session log
 | Date | What | Branch / commit |
 |---|---|---|
+| 2026-12-08 | LAUNCH: launch_mode live, QA 0 errors (41 indexable pages in sitemap); Cloudflare setup finished via Chrome agent; competitor .com sitemap studied. | claude/eager-darwin-2v7vze |
 | 2026-12-08 | Cloudflare Chrome prompt (prompts/04). Batch 4 part 1: inverter, capacitor, fan motor (3 real clips), leak detection, error codes + link backfill; independent review. | claude/eager-darwin-2v7vze |
 | 2026-12-08 | Batch 3 rest: split AC cleaning, compressor, duct cleaning, AC tripping, /prices/, cleaning price; review 3B fixes; ac-cleaning de-duplicated vs split page. Launch set complete (36 pages). | claude/eager-darwin-2v7vze |
 | 2026-12-08 | Owner: 14 days confirmed, Pakistani + Indian team, AC authority first. Registry +21 AC/brand pages; Pakistani + Indian technician pages built + reviewed; QA 0 errors. | claude/eager-darwin-2v7vze |
