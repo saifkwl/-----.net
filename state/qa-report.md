@@ -1,6 +1,6 @@
 # QA report — xn-----dtdkc7kcpdjp6ardag.net
 
-Generated: 2026-12-08 10:06 UTC · launch_mode: **preview** · pages in dist: 20 · indexable: 0 · in sitemap: 19
+Generated: 2026-12-08 10:15 UTC · launch_mode: **preview** · pages in dist: 20 · indexable: 0 · in sitemap: 19
 
 **Result: 0 error(s), 0 warning(s)** — no blocking errors.
 
@@ -29,11 +29,11 @@ _None._
 | /privacy-policy/ | 19 / 18 | 1 | 62% |
 | /problems/ | 19 / 2 | 1 | 66% |
 | /services/ac-cleaning/ | 19 / 5 | 1 | 79% |
-| /services/ac-maintenance/ | 19 / 6 | 1 | 75% |
+| /services/ac-maintenance/ | 19 / 6 | 1 | 74% |
 | /services/ac-repair/ | 19 / 9 | 1 | 78% |
-| /services/ac-technician-24-hours/ | 19 / 3 | 1 | 80% |
+| /services/ac-technician-24-hours/ | 19 / 3 | 1 | 79% |
 | /services/central-ac-maintenance/ | 19 / 5 | 1 | 75% |
-| /services/central-ac-repair/ | 19 / 8 | 1 | 80% |
-| /services/ | 19 / 13 | 1 | 72% |
+| /services/central-ac-repair/ | 19 / 8 | 1 | 79% |
+| /services/ | 19 / 13 | 1 | 75% |
 
 Full per-page data: state/link-graph.csv
