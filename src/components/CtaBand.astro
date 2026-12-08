@@ -1,0 +1,23 @@
+---
+// CtaBand.astro — final CTA at the end of every page. `title` and `text` are REQUIRED (no default claim text, lesson A3).
+import Icon from './Icon.astro';
+import { telHref, phoneLocal, waHref } from '../config/site';
+interface Props { title: string; text: string; formOnPage?: boolean }
+const { title, text, formOnPage = true } = Astro.props;
+const wa = waHref(Astro.url.pathname);
+---
+<section class="section section--band" aria-label="اطلب فني تكييف">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>{title}</h2>
+        <p>{text}</p>
+      </div>
+      <div class="btn-row">
+        {telHref && <a class="btn btn--call btn--light" href={telHref}><Icon name="phone" /> <bdi dir="ltr">{phoneLocal}</bdi></a>}
+        {wa && <a class="btn btn--wa" href={wa} target="_blank" rel="noopener"><Icon name="wa" /> واتساب</a>}
+        <a class="btn btn--ghost" href={formOnPage ? '#estimate' : '/contact/#estimate'}>نموذج الطلب</a>
+      </div>
+    </div>
+  </div>
+</section>

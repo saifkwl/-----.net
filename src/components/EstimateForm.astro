@@ -1,0 +1,61 @@
+---
+// EstimateForm.astro — 1-STEP WhatsApp request form (playbook/arabic-kuwait.md §7).
+// Two selects (problem/service + governorate), optional name + details, one button. No phone field:
+// WhatsApp already shows the customer's number. No offer text (offers are empty in config).
+import Icon from './Icon.astro';
+import { site, business, leadCapture, whatsappDigits } from '../config/site';
+interface Props { id?: string; heading?: string; preselect?: string; intro?: string }
+const { id = 'estimate', heading = 'اطلب فني تكييف الآن', preselect, intro = 'اختر المشكلة والمحافظة، ثم اضغط الزر: تُفتح رسالة واتساب جاهزة لترسلها لنا.' } = Astro.props;
+const problems = [
+  'المكيف لا يبرد', 'المكيف ينقط ماء', 'المكيف يفصل / الكهرباء تطيح', 'صوت عالٍ في المكيف', 'رائحة من المكيف',
+  'المكيف لا يشتغل', 'صيانة دورية', 'تنظيف / غسيل مكيف', 'تعبئة فريون', 'تكييف مركزي', 'مشكلة أخرى',
+];
+const areas = [...(business.service_areas || []), 'منطقة أخرى'];
+---
+<section class="form-section" aria-labelledby={`${id}-h`}>
+<form class="estimate-form" id={id} data-wa={whatsappDigits} data-domain={site.domain} data-greeting={leadCapture?.whatsapp_greeting || ''} novalidate>
+  <h2 class="ef-heading" id={`${id}-h`}>{heading}</h2>
+  <p class="ef-intro">{intro}</p>
+  <div class="ef-grid">
+    <label class="ef-field">ما المشكلة أو الخدمة؟
+      <select name="service" required>
+        <option value="">اختر</option>
+        {problems.map((p) => <option value={p} selected={p === preselect}>{p}</option>)}
+      </select>
+    </label>
+    <label class="ef-field">في أي محافظة؟
+      <select name="area" required>
+        <option value="">اختر المحافظة</option>
+        {areas.map((a) => <option value={a}>{a}</option>)}
+      </select>
+    </label>
+    <label class="ef-field">الاسم (اختياري)
+      <input name="name" autocomplete="name" />
+    </label>
+    <label class="ef-field">المنطقة أو تفاصيل أخرى (اختياري)
+      <input name="details" placeholder="مثال: السالمية، مكيف سبليت غرفة النوم" />
+    </label>
+  </div>
+  <button type="submit" class="btn btn--wa ef-submit"><Icon name="wa" /> أرسل الطلب على واتساب</button>
+  <p class="ef-error" role="alert" hidden></p>
+  {leadCapture?.privacy_note && <p class="ef-fine">نستخدم بياناتك للرد على طلبك فقط. <a href="/privacy-policy/">سياسة الخصوصية</a></p>}
+  <div class="ef-preview" hidden><p>رقم واتساب غير مضبوط — معاينة الرسالة:</p><pre></pre></div>
+</form>
+</section>
+
+<script>
+  import { buildMessage } from '../lib/estimate-message';
+  for (const form of document.querySelectorAll<HTMLFormElement>('form.estimate-form')) {
+    const err = form.querySelector<HTMLElement>('.ef-error')!;
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const d = Object.fromEntries(new FormData(form)) as Record<string, string>;
+      if (!d.service || !d.area) { err.textContent = 'اختر المشكلة والمحافظة من فضلك.'; err.hidden = false; return; }
+      err.hidden = true;
+      const text = buildMessage(d, form.dataset.greeting || '', form.dataset.domain || '', decodeURI(location.pathname));
+      const wa = form.dataset.wa;
+      if (!wa) { const p = form.querySelector<HTMLElement>('.ef-preview')!; p.hidden = false; p.querySelector('pre')!.textContent = text; return; }
+      window.open(`https://wa.me/${wa}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+    });
+  }
+</script>

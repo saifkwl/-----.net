@@ -1,0 +1,15 @@
+---
+// Related.astro — related built pages (cards). Unbuilt targets are dropped automatically.
+import { isBuilt, row } from '../lib/registry';
+interface Props { urls: string[]; heading?: string }
+const { urls, heading = 'صفحات ذات صلة' } = Astro.props;
+const items = urls.filter((u) => isBuilt(u)).map((u) => ({ url: u, title: row(u)?.primary_keyword || u }));
+---
+{items.length > 0 && (
+  <nav class="related" aria-label={heading}>
+    <h2>{heading}</h2>
+    <ul class="related__grid">
+      {items.map((it) => <li><a href={it.url}>{it.title}</a></li>)}
+    </ul>
+  </nav>
+)}

@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import HeroCta from '../components/HeroCta.astro';
+import Link from '../components/Link.astro';
+---
+<Base title="الصفحة غير موجودة | فني تكييف الكويت" description="الصفحة التي تبحث عنها غير موجودة. تواصل مع فني تكييف في الكويت بالاتصال أو واتساب." noindex formOnPage={false}>
+  <section class="section">
+    <div class="wrap">
+      <h1>الصفحة غير موجودة</h1>
+      <p>ربما تغيّر الرابط. إذا كان مكيفك معطلًا الآن، تواصل معنا مباشرة:</p>
+      <HeroCta />
+      <p><Link to="/">الرئيسية</Link> · <Link to="/services/">كل الخدمات</Link> · <Link to="/contact/">تواصل معنا</Link></p>
+    </div>
+  </section>
+</Base>

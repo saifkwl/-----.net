@@ -1,0 +1,13 @@
+---
+// StickyBar.astro — fixed bottom bar on mobile (≤ 980 px): Call (primary) · WhatsApp · Form (#estimate on the same page).
+import Icon from './Icon.astro';
+import { telHref, waHref } from '../config/site';
+interface Props { formOnPage?: boolean }
+const { formOnPage = true } = Astro.props;
+const wa = waHref(Astro.url.pathname);
+---
+<nav class="sticky-bar" aria-label="تواصل سريع">
+  {telHref && <a class="call" href={telHref}><Icon name="phone" />اتصال</a>}
+  {wa && <a class="wa" href={wa} target="_blank" rel="noopener"><Icon name="wa" />واتساب</a>}
+  <a class="est" href={formOnPage ? '#estimate' : '/contact/#estimate'}><Icon name="tool" />اطلب فني</a>
+</nav>

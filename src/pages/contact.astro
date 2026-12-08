@@ -1,0 +1,41 @@
+---
+import Page from '../layouts/Page.astro';
+import Link from '../components/Link.astro';
+import { telHref, waHref, phoneLocal, phoneIntl } from '../config/site';
+const wa = waHref('/contact/');
+---
+<Page
+  title="رقم فني تكييف في الكويت | اتصال وواتساب 9808 2881"
+  description="رقم فني تكييف في الكويت: 9808 2881 للاتصال وواتساب، والخط يعمل 24 ساعة. أرسل نوع المكيف والمشكلة والمنطقة ليصلك الفني إلى البيت."
+  h1="رقم فني تكييف في الكويت: 9808 2881"
+  answer="رقم فني تكييف الكويت للاتصال وواتساب هو 9808 2881 (من خارج الكويت: ‎+965 9808 2881). الخط يعمل 24 ساعة كل أيام الأسبوع. أرسل نوع المكيف والمشكلة والمنطقة، ونتفق معك على موعد زيارة الفني إلى بيتك."
+  crumbs={[{ name: 'تواصل معنا', url: '/contact/' }]}
+  ctaTitle="جاهز للتواصل؟" ctaText="اتصل الآن أو أرسل رسالة واتساب، والخط يعمل في أي ساعة."
+  formHeading="أرسل طلبك الآن"
+  kind="plain" aside={false}
+>
+  <h2>طرق التواصل</h2>
+  <div class="table-wrap">
+    <table class="data">
+      <caption>بيانات التواصل</caption>
+      <tbody>
+        <tr><th scope="row">اتصال</th><td><a href={telHref}><bdi dir="ltr">{phoneLocal}</bdi></a></td></tr>
+        <tr><th scope="row">واتساب</th><td><a href={wa} target="_blank" rel="noopener"><bdi dir="ltr">{phoneLocal}</bdi></a></td></tr>
+        <tr><th scope="row">من خارج الكويت</th><td><bdi dir="ltr">{phoneIntl}</bdi></td></tr>
+        <tr><th scope="row">ساعات الخط</th><td>24 ساعة، كل أيام الأسبوع</td></tr>
+        <tr><th scope="row">المناطق</th><td>محافظات الكويت الست، زيارة منزلية</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>ماذا تكتب في رسالة واتساب؟</h2>
+  <p>كلما كانت رسالتك أوضح، استعد الفني أفضل قبل الزيارة:</p>
+  <ol>
+    <li><strong>نوع المكيف:</strong> سبليت، شباك، مركزي، وحدة، أو مخفي. وعدد الوحدات إن كانت أكثر من واحدة.</li>
+    <li><strong>المشكلة:</strong> لا يبرد، ينقط ماء، يفصل، صوت، رائحة، أو صيانة.</li>
+    <li><strong>منذ متى:</strong> فجأة اليوم أم تدريجيًا منذ أسابيع.</li>
+    <li><strong>المنطقة والقطعة:</strong> مثل "السالمية، قطعة 10".</li>
+    <li><strong>صورة:</strong> للملصق على الوحدة (الموديل والسعة) أو لرمز الخطأ على الشاشة.</li>
+  </ol>
+  <p>لا تعرف أي خدمة تحتاج؟ صفحة <Link to="/services/">خدمات التكييف</Link> تربط كل مشكلة بالخدمة المناسبة.</p>
+</Page>

@@ -1,0 +1,44 @@
+---
+import Link from './Link.astro';
+import { site, telHref, phoneLocal, waHref, serviceAreas } from '../config/site';
+import { registry, isBuilt } from '../lib/registry';
+const svc = registry.filter((r) => r.family === 'services' && r.page_type === 'service' && isBuilt(r.url)).slice(0, 8);
+const areas = registry.filter((r) => r.family === 'areas' && r.url.split('/').length === 4 && isBuilt(r.url)).slice(0, 8);
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand"><b>{site.site_name}</b></p>
+      <p>فني تكييف يزورك في البيت لتصليح وصيانة المكيفات في الكويت، والخط يعمل 24 ساعة.</p>
+      <ul class="contact-list">
+        {telHref && <li><a href={telHref}>اتصال: <bdi dir="ltr">{phoneLocal}</bdi></a></li>}
+        <li><a href={waHref('/')} target="_blank" rel="noopener">واتساب: <bdi dir="ltr">{phoneLocal}</bdi></a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-h">الخدمات</p>
+      <ul>{svc.map((r) => <li><a href={r.url}>{r.primary_keyword}</a></li>)}</ul>
+    </div>
+    <div>
+      <p class="footer-h">المناطق</p>
+      <ul>
+        {areas.length ? areas.map((r) => <li><a href={r.url}>{r.primary_keyword}</a></li>) : serviceAreas.map((a) => <li>{a}</li>)}
+      </ul>
+    </div>
+    <div>
+      <p class="footer-h">الموقع</p>
+      <ul>
+        <li><Link to="/about/">من نحن</Link></li>
+        <li><Link to="/contact/">تواصل معنا</Link></li>
+        <li><Link to="/problems/">أعطال المكيفات</Link></li>
+        <li><Link to="/prices/">الأسعار</Link></li>
+        <li><Link to="/privacy-policy/">سياسة الخصوصية</Link></li>
+        <li><Link to="/terms/">الشروط</Link></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <p>© {year} {site.site_name}. الصور توضيحية وليست صورًا لأعمالنا.</p>
+  </div>
+</footer>

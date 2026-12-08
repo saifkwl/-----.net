@@ -1,0 +1,5 @@
+---
+import { updated } from '../lib/registry';
+const d = updated(Astro.url.pathname.endsWith('/') ? Astro.url.pathname : Astro.url.pathname + '/');
+---
+{d && <p class="updated">آخر تحديث: <time datetime={d}><bdi>{d}</bdi></time> · المعلومات من مصادر مذكورة في الصفحة</p>}

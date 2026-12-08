@@ -1,0 +1,10 @@
+---
+// Link.astro — internal link that is only rendered as <a> when the target page is BUILT
+// (state/page-registry.csv status built|reviewed). Otherwise the anchor text stays plain text.
+// Links to future pages can be written now; they switch on automatically when the target is built,
+// so no link ever points to a missing page.
+import { isBuilt } from '../lib/registry';
+interface Props { to: string; class?: string }
+const { to, class: cls } = Astro.props;
+---
+{isBuilt(to) ? <a href={to} class={cls}><slot /></a> : <span class={cls}><slot /></span>}

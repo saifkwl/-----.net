@@ -1,0 +1,18 @@
+---
+// StockImage.astro — ILLUSTRATIVE stock photo (src/assets/stock). Never captioned as our job, crew or a Kuwait home.
+// Optional overlay chip (HTML text on top of the image = "layer"), always readable, aria-hidden decoration.
+import { Image } from 'astro:assets';
+interface Props { name: string; alt: string; eager?: boolean; chip?: string; class?: string; sizes?: string; square?: boolean; caption?: string }
+const { name, alt, eager = false, chip, class: cls = '', sizes = '(max-width: 700px) 100vw, 560px', square = false, caption } = Astro.props;
+const all = import.meta.glob<{ default: ImageMetadata }>('../assets/stock/*.{jpg,png}', { eager: true });
+const key = Object.keys(all).find((k) => k.endsWith(`/${name}${square ? '-sq' : ''}.jpg`) || k.endsWith(`/${name}.png`));
+if (!key) throw new Error(`Stock image not found: ${name}`);
+const src = all[key].default;
+const isPng = key.endsWith('.png');
+---
+<figure class={`stock ${cls}`.trim()}>
+  <Image src={src} alt={alt} widths={isPng ? [480, 760, src.width] : [360, 600]} sizes={sizes} format="webp" quality={isPng ? 72 : 62}
+    loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} />
+  {chip && <span class="stock__chip" aria-hidden="true">{chip}</span>}
+  {caption && <figcaption>{caption}</figcaption>}
+</figure>
