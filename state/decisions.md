@@ -15,3 +15,8 @@
 | D-11 | 2026-12-08 | Launch set = batches 1–3 (32 pages incl. 6 governorate pages); 15 single-area pages only with ≥ 4 local facts each (batch 5) | Owner: ~30 pages at launch, rest slowly, keywords on merit |
 | D-12 | 2026-12-08 | Initial kit commit pushed straight to empty `main` (no base branch existed for a PR); all site work via PR | Repo was empty |
 | D-13 | 2026-12-08 | Phone numbers in Arabic text use U+00A0 between digit groups | RTL bidi reversed "9808 2881" (lesson F9) |
+| D-14 | 2026-12-08 | Owner "14 repair work warranty" written as 14 days on repair work; new parts per manufacturer | Sister business card says 14 days; confirm with owner |
+| D-15 | 2026-12-08 | Real work media from owner's other repo used after cropping its brand watermark (ffmpeg crop) | No sister-brand marks on this site (portfolio §4) |
+| D-16 | 2026-12-08 | Washing machine + fridge repair now offered → 2 service pages; D-09 superseded for appliances | Owner answer |
+| D-17 | 2026-12-08 | Governorate pages = one template + per-governorate data (intro, facts, homes, AC list, extra, tip, FAQs) | Unique ratio 0.6–0.7, avoids swapped-name doorway pages |
+| D-18 | 2026-12-08 | No prices on appliance pages (no researched Kuwait range yet); only "price before work" | Never invent prices |

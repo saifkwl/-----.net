@@ -1,4 +1,4 @@
-# Image catalog — all ILLUSTRATIVE (Adobe Stock previews, comp licence) — license before launch
+# Image catalog — stock photos are ILLUSTRATIVE (owner 2026-12-08: commercial use allowed) + real work media
 
 Source files: `images-source/` (owner upload). Processed by `npm run images` (`scripts/make-images.py`) into `src/assets/stock/`.
 Never caption as our job, our technician or a Kuwait home. Alt text describes what is visible + "(صورة توضيحية)".
@@ -26,3 +26,12 @@ Never caption as our job, our technician or a Kuwait home. Alt text describes wh
 
 Collages (transparent PNG): collage-home-hero (home hero) · collage-repair · collage-problems · collage-central · collage-cleaning ·
 collage-services · collage-areas (for /areas/) · collage-gas (spare). `band-duotone.jpg` (spare). OG: `public/og-default.png`.
+
+## Real work media (owner's own jobs, 2026-12-08) — watermark of the other brand cropped out
+| File | Shows | Used on |
+|---|---|---|
+| src/assets/real/ac-gas-pressure-check.jpg + videos/ac-gas-pressure-check.mp4 | gauges on a split unit | home, ac-repair, ac-gas-refill |
+| src/assets/real/ac-outdoor-unit-washing.jpg + videos/ac-outdoor-unit-washing.mp4 | washing an outdoor unit | home, ac-cleaning |
+| src/assets/real/ac-outdoor-fan-motor-running.jpg + videos/…mp4 | outdoor fan motor test | home, split-ac-repair |
+| src/assets/real/ac-fan-motor-workshop.jpg, ac-outdoor-unit-fan-motor.jpg | fan motor repair | home, ac-repair |
+Captions: "من أعمالنا الفعلية" (true — owner's own work). Stock images stay labelled صورة توضيحية.
