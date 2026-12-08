@@ -209,7 +209,7 @@ function hostOf(u) { try { return new URL(u).hostname.toLowerCase().replace(/^ww
 
 // ---------------------------------------------------------------- parse pages
 const allFiles = walk(DIST);
-const htmlFiles = allFiles.filter((f) => f.endsWith('.html'));
+const htmlFiles = allFiles.filter((f) => f.endsWith('.html') && !/(^|[\\/])google[0-9a-f]+\.html$/.test(f)); // skip Search Console verification files
 const pages = new Map();
 
 for (const f of htmlFiles) {
