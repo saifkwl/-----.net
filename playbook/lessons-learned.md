@@ -88,3 +88,5 @@ of Phase 2 and before every batch. If a new mistake repeats twice, add a row her
 | F6 | Owner wanted a 1-step form; kit form was 2-step with a phone field | `EstimateForm` = 1 step, no phone field (WhatsApp shows the number); mobile-check `form-flow` tests 1 step |
 | F7 | Owner's photos were 240 px Adobe Stock previews (comp licence only) | Use small/collaged, text in HTML, never as "our job"; license before launch (STATUS blocker) |
 | F8 | Competitor list contained a domain almost identical to ours (فني-تكييف-الكويت.com) | Never reuse its wording/structure/images; research notes record "how this page differs" |
+| F9 | Phone "9808 2881" with a normal space showed as "2881 9808" inside Arabic sentences (two LTR digit groups + neutral space in an RTL paragraph) | Phone numbers use a no-break space (U+00A0, bidi class CS → one number) or `<bdi dir="ltr">`; `phoneLocal` in site.ts uses U+00A0; mobile-check `phone-reversed` |
+| F10 | Arabic number ranges ("5–10 د.ك") display right-to-left (10–5 visually) — that is correct for Arabic readers; do NOT force them LTR | Only phone numbers are isolated; ranges stay in the Arabic flow |

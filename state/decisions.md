@@ -1,0 +1,17 @@
+# Decisions (non-obvious choices) — newest last
+
+| # | Date | Decision | Why |
+|---|---|---|---|
+| D-01 | 2026-12-08 | Brand name = domain words "فني تكييف الكويت" | Owner gave no brand name; exact-match domain; change in site.config.yaml if the owner gives one |
+| D-02 | 2026-12-08 | Canonical, sitemap, robots, og:url, schema use punycode `https://xn-----dtdkc7kcpdjp6ardag.net`; Arabic domain only for display + WhatsApp message | One form avoids canonical/sitemap mismatch (lesson F5) |
+| D-03 | 2026-12-08 | URL slugs in Latin (`/services/ac-repair/`) not Arabic | Arabic slugs become long %-encoded strings when shared; Arabic keywords sit in H1/title/content |
+| D-04 | 2026-12-08 | Unanswered owner questions = NOT confirmed: no free/discount/offer, no same-day/arrival time, no warranty, no original parts, no price-before-work, no contracts | Kit truth rule; QA blocks Arabic patterns |
+| D-05 | 2026-12-08 | "24 ساعة" means the phone/WhatsApp line is open 24/7 — never an arrival time | Owner said 24-hour service; arrival time not given |
+| D-06 | 2026-12-08 | Stock images only as illustrations (captions say توضيحية), collages as transparent PNG with HTML overlay chips (text stays crawlable) | Not real job photos (lesson A-truth, F7) |
+| D-07 | 2026-12-08 | 1-step form: problem + governorate (required), name + details optional, no phone field; submit opens WhatsApp with "أُرسلت من: domain/path" | Owner asked for a short 1-step form; WhatsApp shows the number (F6) |
+| D-08 | 2026-12-08 | Prices shown = Kuwaiti market listings (Dec 2026) with date and basis, competitors not linked; no capacitor price (none published) | Kit price rule; no invented numbers |
+| D-09 | 2026-12-08 | Appliance repair (washing machine, fridge), car AC, home electrician, unit sales = not offered and stated plainly on /services/ | services_not_offered until the owner says otherwise |
+| D-10 | 2026-12-08 | Brand keywords (Coolex, Al-Ghanim, LG …) and nationality keywords deferred, English keywords deferred (Arabic-only site) | Owner unanswered; avoid "agent" impression |
+| D-11 | 2026-12-08 | Launch set = batches 1–3 (32 pages incl. 6 governorate pages); 15 single-area pages only with ≥ 4 local facts each (batch 5) | Owner: ~30 pages at launch, rest slowly, keywords on merit |
+| D-12 | 2026-12-08 | Initial kit commit pushed straight to empty `main` (no base branch existed for a PR); all site work via PR | Repo was empty |
+| D-13 | 2026-12-08 | Phone numbers in Arabic text use U+00A0 between digit groups | RTL bidi reversed "9808 2881" (lesson F9) |
