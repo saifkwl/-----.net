@@ -1,0 +1,5 @@
+# /services/ac-leak-detection/ — research note (2026-12-08)
+- Low refrigerant = leak; refrigerant is not used up; topping up without fixing repeats fault (T10, EPA 608 consumer guidance).
+- Methods: electronic detector (most common, pinpoints; check compatibility with HFCs), soap bubbles (cheap, confirms spot, less sensitive), UV dye (needs time to circulate, finds several leaks), nitrogen pressure test after recovering charge for hard leaks (never air/oxygen); pressure-decay tests show a leak exists but not where → combine with a locating method. Sources: EPA leak testing guide https://www.epa.gov/sites/default/files/documents/RealZeroGuidetoGoodLeakTesting.pdf ; 40 CFR 82 subpart F verification test list https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F ; ACHR News https://www.achrnews.com/articles/115414-the-professor-basic-leak-detection-methods
+- Signs: weak cooling, ice on pipes / frozen coil (T9), oily spot at joints (oil travels with refrigerant — ACHR News), hissing.
+- Market: gas refill split 15–25 KWD (_shared-kuwait.md) — refill only after repair.
